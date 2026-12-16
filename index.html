@@ -238,7 +238,7 @@ footer a{color:var(--mut)}
 #secAR tr.hq td{background:color-mix(in srgb,var(--acc2) 10%,transparent)}#secAR tr.hq td:first-child{box-shadow:inset 3px 0 var(--acc2);color:var(--acc2)}
 #secAR .sw .grp{min-width:92px}
 @media(max-width:560px){#secAR .sw .grp{min-width:0;width:100%}.mode .k{font-size:.8rem}}
-#sw.rows{display:block}#sw.rows .sw+.sw{margin-top:6px}
+#sw.rows{display:block}.c>p.lg{padding:10px 16px 14px}.sw button.lk{opacity:.55}.sw button.lk.on{opacity:1}#sw.rows .sw+.sw{margin-top:6px}
 @media(max-width:560px){.top .logo{display:none}.top .in{gap:6px;padding:8px}.cty button{padding:6px 8px;gap:5px;font-size:.82rem}.mode{margin-right:0}.brand{margin-right:auto}}
 </style></head><body data-c="ar">
 <header class="top"><div class="in">
@@ -260,13 +260,15 @@ footer a{color:var(--mut)}
 <div class="tabs" id="tabs"></div>
 <div id="v"></div>
 <details class="c" id="selHelp" hidden><summary>❓ ¿Cómo funciona el modo Selecciones?</summary><ul>
-<li>La fuerza de cada selección sale del <b>ranking FIFA del 7 de octubre de 2026</b> (210 selecciones), con algo de azar por torneo y la racha de cada equipo. En las eliminatorias se juega de local y visitante; en los torneos finales, en cancha neutral, y los anfitriones tienen media localía.</li>
-<li><b>Nations League 2026-27:</b> arranca con las tablas reales después de la fecha 5 y se juega la fecha 6. Después vienen los cuartos (ida y vuelta), los repechajes de ascenso y descenso (A/B, B/C y C/D) y la Final Four. Es la última edición con Liga D.</li>
-<li><b>Eurocopa 2028:</b> 12 grupos de eliminatorias; van los 12 primeros y los 8 mejores segundos. Los anfitriones (Inglaterra, Escocia, Gales e Irlanda) tienen 2 lugares reservados, y el resto se define en un repechaje con ganadores de grupo de la Nations League. El torneo final es de 24 equipos.</li>
-<li><b>Copa América 2028:</b> en Estados Unidos, con las 10 de Conmebol y 6 de Concacaf (como en 2024). Todavía no está confirmado si serán 16 o 20 equipos.</li>
-<li><b>Mundial 2030:</b> la FIFA todavía no anunció los formatos, así que se usan los de las eliminatorias de 2026 adaptados a los 6 anfitriones (España, Portugal, Marruecos, Argentina, Uruguay y Paraguay). Cupos: UEFA 14 + 2 anfitriones, CAF 8 + Marruecos, Conmebol 3 + 3 anfitriones (que juegan las eliminatorias igual), AFC 8, Concacaf 6, OFC 1 y 2 por el repechaje intercontinental. El Mundial es de 48 equipos: 12 grupos, pasan los 2 primeros y los 8 mejores terceros.</li>
-<li>Los sorteos se hacen por bombos según el ranking; en el Mundial no puede haber dos equipos de la misma confederación en un grupo (salvo Europa, hasta dos).</li>
-<li>Las competencias que dependen de otras (la Eurocopa, el repechaje y el Mundial) se arman cuando terminan las anteriores; si falta alguna, un botón la simula al toque.</li></ul></details>
+<li><b>Es una cadena:</b> cada ciclo tiene 4 pasos y un paso se puede jugar solo cuando terminaron todas las competencias del anterior. <b>1)</b> Eliminatorias del Mundial y clasificaciones a las copas, <b>2)</b> las copas (Copa Asiática, Copa Africana, Copa Oro, Eurocopa, Copa América y Copa de Oceanía), <b>3)</b> el repechaje intercontinental y <b>4)</b> el Mundial. Si entrás a una competencia que todavía no se puede jugar, un botón simula al toque todo lo que falta (lo que jugaste a mano se respeta). Si volvés a jugar una competencia, se borran las que vienen después.</li>
+<li><b>Dos cadenas:</b> el camino al Mundial 2030 y, cuando termina, el camino al Mundial 2034 (Arabia Saudita), con las copas que se juegan entre los dos Mundiales: Copa Oro 2031 y Eurocopa, Copa América, Copa Africana, Copa Asiática y Copa de Oceanía 2032.</li>
+<li>En el ciclo 2030 la fuerza de cada selección sale del <b>ranking FIFA del 7 de octubre de 2026</b> (210 selecciones), con algo de azar por torneo y la racha de cada equipo. En el ciclo 2034 sale de un <b>ranking nuevo</b> que se calcula con todos los partidos que jugaste en el ciclo 2030 (con la fórmula del ranking FIFA). Lo podés ver en "📈 Ranking 2030".</li>
+<li>En las eliminatorias se juega de local y visitante; en los torneos finales, en cancha neutral, y los anfitriones tienen media localía.</li>
+<li><b>Clasificaciones del ciclo 2030 con datos reales:</b> la Nations League arranca con las tablas reales después de la fecha 5. La clasificación a la Copa Africana 2027 arranca con las tablas reales después de la fecha 4 (en los grupos de Kenia, Uganda y Tanzania, que ya están clasificados, pasa solo el mejor de los otros). La clasificación a la Copa Oro 2027 son los Prelims de marzo de 2027 con las llaves reales; los 8 que ya clasificaron y el invitado Arabia Saudita están adentro. La clasificación a la Copa Asiática 2027 ya terminó de verdad, así que se juega con los grupos reales del sorteo.</li>
+<li><b>Copa Oro 2027:</b> el formato nuevo, 2 grupos de 8 donde cada uno juega 4 partidos (uno contra cada bombo) y pasan 4 por grupo a cuartos. También es la <b>clasificación a la Copa América 2028</b>: van los semifinalistas de la Concacaf y los mejores eliminados en cuartos hasta completar 6 (Estados Unidos no tiene lugar directo por ser sede). La Copa América 2032 usa la misma regla con la Copa Oro 2031.</li>
+<li><b>Eurocopa:</b> 12 grupos de clasificación; van los 12 primeros y los 8 mejores segundos, los anfitriones tienen 2 lugares reservados y el resto sale de un repechaje (en 2028 con la Nations League). El torneo final es de 24 equipos. <b>Copa Africana y Copa Asiática:</b> 24 equipos, 6 grupos de 4, pasan los 2 primeros y los 4 mejores terceros. <b>Copa de Oceanía:</b> las 8 mejores de la OFC, sin clasificación.</li>
+<li><b>Mundiales:</b> la FIFA todavía no anunció los formatos de las eliminatorias, así que se usan los de 2026. Cupos: UEFA 16, CAF 9, AFC 8, Conmebol 6, Concacaf 6, OFC 1 y 2 por el repechaje; los anfitriones salen del cupo de su confederación (en 2030 España, Portugal y Marruecos, más Argentina, Uruguay y Paraguay por el centenario, que juegan las eliminatorias igual; en 2034 Arabia Saudita). Son de 48 equipos: 12 grupos, pasan los 2 primeros y los 8 mejores terceros.</li>
+<li>Lo que todavía no está definido (sedes de la Copa América, la Copa Africana y la Copa Asiática 2032, formatos de las clasificaciones de 2031-2034) está armado con los formatos actuales. Los sorteos se hacen por bombos según el ranking; en el Mundial no puede haber dos equipos de la misma confederación en un grupo (salvo Europa, hasta dos).</li></ul></details>
 <details class="c" id="arHelp"><summary>❓ ¿Cómo funciona?</summary><ul>
 <li>Hay <b>2 torneos</b> en el año: Apertura y Clausura. Los 30 equipos están en <b>2 zonas de 15</b>.</li>
 <li>Cada equipo juega <b>16 fechas</b>: 14 contra su zona y 2 contra equipos de la otra zona (uno es su clásico).</li>
@@ -348,8 +350,14 @@ var SEL_RAW="Spain|España|es|E|2011.57~Argentina|Argentina|ar|S|1972.80~France|
    Índices de competencias en GC: 10 en adelante. */
 var NT=[],NTX={},FLAG={};
 SEL_RAW.split("~").forEach(function(l){var p=l.split("|"),t={en:p[0],n:p[1],iso:p[2],c:p[3],s:+p[4]/10};NT.push(t);NTX[t.en]=t;NTX[t.n]=t;FLAG[t.n]=t.iso});
-function NTt(x){return NTX[x]}
-function confT(c,ex){ex=ex||[];return NT.filter(function(t){return t.c==c&&ex.indexOf(t.en)<0}).sort(function(a,b){return b.s-a.s})}
+// Guayana Francesa no es miembro de la FIFA (no está en el ranking) pero juega en la Concacaf: solo entra donde se la nombra
+(function(){var t={en:"French Guiana",n:"Guayana Francesa",iso:"gf",c:"N",s:105,nf:1};NT.push(t);NTX[t.en]=t;NTX[t.n]=t;FLAG[t.n]=t.iso})();
+// CICLOS: 1 = camino al Mundial 2030 (fuerza = ranking FIFA real) · 2 = camino al Mundial 2034 (fuerza = ranking que sale de todo lo jugado en el ciclo 1)
+var CURCY=1,RAT2=null;
+function cyT(t){if(!t)return t;if(CURCY==2&&RAT2&&RAT2.r[t.en]!=null){var o={};for(var k in t)o[k]=t[k];o.s=RAT2.r[t.en];return o}return t}
+function NTt(x){return cyT(NTX[x])}
+function confT(c,ex){ex=ex||[];return NT.filter(function(t){return t.c==c&&!t.nf&&ex.indexOf(t.en)<0}).map(cyT).sort(function(a,b){return b.s-a.s})}
+function byS(K){return function(a,b){return K.T[b].s-K.T[a].s}}
 var SCONF={E:"UEFA",S:"Conmebol",F:"CAF",A:"AFC",N:"Concacaf",O:"OFC"};
 function shufA(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.random()*(i+1)|0,t=a[i];a[i]=a[j];a[j]=t}return a}
 
@@ -437,32 +445,33 @@ var C1=[].concat(r.Dw,cd.filter(function(x){return r.pCD.some(function(p){return
 return chip("🏆","Campeón de la Nations League",gn(K,r.champ))+chip("🥈","Subcampeón",gn(K,r.ru))+"</div>"+listCard("🔁 Ascensos y descensos para la edición 2028-29",["⬆️ Suben a la Liga A: "+nms(K,A1),"⬇️ Bajan a la Liga B: "+nms(K,Ad),"⬆️ Suben a la Liga B: "+nms(K,B1),"⬇️ Bajan a la Liga C: "+nms(K,Bd),"⬆️ Suben a la Liga C: "+nms(K,C1),"⬇️ Bajan a la Liga D: "+nms(K,Cd)])+"<div>"};
 K.leg="";return K}
 
-// ---------- ELIMINATORIAS EURO 2028 ----------
-var EHOST=["England","Scotland","Wales","Republic of Ireland"];
-function mkEQ(){var tm=confT("E"),K=mkSK("EQ","Eliminatorias Eurocopa 2028",tm,["Grupos","Repechaje"]),ids=tm.map(function(_,i){return i}),H=EHOST.map(function(n){return sidx(K,n)});
+// ---------- ELIMINATORIAS DE LA EUROCOPA (2028 y 2032) ----------
+// o: {id, full, hosts (anfitriones con 2 lugares reservados), nl: el repechaje se completa con la Nations League}
+var EHOST=["England","Scotland","Wales","Republic of Ireland"],EHOST32=["Italy","Turkey"];
+function mkEQf(o){var tm=confT("E"),K=mkSK(o.id,o.full,tm,["Grupos","Repechaje"]),ids=tm.map(function(_,i){return i}),H=o.hosts.map(function(n){return sidx(K,n)}).filter(function(i){return i>=0});K.imp=25;
 var G=drawGroups(K,ids,12,function(g,t){return!(H.indexOf(t)>=0&&g.some(function(x){return H.indexOf(x)>=0}))}),res=K.res;
 gtabs(K,G,G.map(function(_,i){return"Grupo "+GL[i]}),function(k){return k==0?"q":k==1?"rd":""});
-K.leg="🟩 Los 12 primeros van a la Euro · 🟦 los 8 mejores segundos también; los otros segundos van al repechaje con ganadores de grupo de la Nations League. Los anfitriones (Inglaterra, Escocia, Gales e Irlanda) tienen 2 lugares reservados si no clasifican.";
+K.leg="🟩 Los 12 primeros van a la Euro · 🟦 los 8 mejores segundos también; "+(o.nl?"los otros segundos van al repechaje con ganadores de grupo de la Nations League":"los otros segundos y los mejores terceros van al repechaje")+". Los anfitriones ("+o.hosts.map(function(n){return NTX[n].n}).join(", ")+") tienen 2 lugares reservados si no clasifican.";
 staged(K,[function(){return grpRounds(K,G,1,0,0)},
-function(){var O=G.map(function(g){return ord(K,g)}),W=O.map(function(o){return o[0]}),R2=rkX(K,O.map(function(o){return o[1]})),q=W.concat(R2.slice(0,8)),rest=R2.slice(8);
-var hn=H.filter(function(h){return q.indexOf(h)<0}).sort(function(a,b){return K.T[b].s-K.T[a].s}),resv=hn.slice(0,2);rest=rest.filter(function(x){return resv.indexOf(x)<0});
-res.direct=q;res.resv=resv;var P=4-resv.length;res.P=P;
-// la Nations League define los otros equipos del repechaje
-var NL=selEnsure(10),gw=NL.res.gw.map(function(i){return sidx(K,NL.T[i].n)}).filter(function(i){return i>=0&&q.indexOf(i)<0&&resv.indexOf(i)<0&&rest.indexOf(i)<0}),need=(P==4?8:P*4)-rest.length,
-pool=rest.concat(gw.slice(0,need));if(pool.length<(P==4?8:P*4)){var ex=ids.filter(function(i){return q.indexOf(i)<0&&resv.indexOf(i)<0&&pool.indexOf(i)<0}).sort(function(a,b){return K.T[b].s-K.T[a].s});pool=pool.concat(ex.slice(0,(P==4?8:P*4)-pool.length))}
-pool.sort(function(a,b){return K.T[b].s-K.T[a].s});res.pool=pool;K.sd={};pool.forEach(function(x,i){K.sd[x]=i});
+function(){var O=G.map(function(g){return ord(K,g)}),W=O.map(function(x){return x[0]}),R2=rkX(K,O.map(function(x){return x[1]})),q=W.concat(R2.slice(0,8)),rest=R2.slice(8);
+var hn=H.filter(function(h){return q.indexOf(h)<0}).sort(byS(K)),resv=hn.slice(0,2);rest=rest.filter(function(x){return resv.indexOf(x)<0});
+res.direct=q;res.resv=resv;var P=4-resv.length,N=P==4?8:P*4;res.P=P;var pool=rest.slice(),used=function(i){return q.indexOf(i)>=0||resv.indexOf(i)>=0||pool.indexOf(i)>=0};
+if(o.nl){var NL=selEnsure(10),gw=NL.res.gw.map(function(i){return sidx(K,NL.T[i].n)}).filter(function(i){return i>=0&&!used(i)});pool=pool.concat(gw.slice(0,N-pool.length))}
+else{var T3=rkX(K,O.map(function(x){return x[2]})).filter(function(i){return!used(i)});pool=pool.concat(T3.slice(0,N-pool.length))}
+if(pool.length<N){var ex=ids.filter(function(i){return!used(i)}).sort(byS(K));pool=pool.concat(ex.slice(0,N-pool.length))}
+pool.sort(byS(K));res.pool=pool;K.sd={};pool.forEach(function(x,i){K.sd[x]=i});
 if(P==4){res.mode=4;return twoR("Repechaje",1,[0,1,2,3].map(function(i){return[pool[7-i],pool[i]]}))}
 res.mode=P;var sf=[];for(var p=0;p<P;p++){var g=pool.filter(function(_,i){return i%P==p});sf.push([g[0],g[3]],[g[1],g[2]])}return koR(K,"Repechaje · semifinales",1,sf,0)},
 function(){if(K.res.mode==4){K.res.po=winsOf(lastR(K));return null}var w=winsOf(lastR(K)),f=[];for(var i=0;i<w.length;i+=2)f.push(bm(K,w[i],w[i+1]));return koR(K,"Repechaje · finales",1,f,0)},
 function(){if(K.res.mode!=4)K.res.po=winsOf(lastR(K));K.res.q=[].concat(K.res.direct,K.res.resv,K.res.po);return null}]);
-K.ban=function(){var r=K.res;if(!r.q)r.q=[].concat(r.direct,r.resv,r.po);return"</div>"+listCard("🎟️ Clasificados a la Eurocopa 2028 (24)",["Ganadores de grupo y mejores segundos: "+nms(K,r.direct),(r.resv.length?"Anfitriones con lugar reservado: "+nms(K,r.resv):"Los anfitriones no necesitaron el lugar reservado."),"Por el repechaje: "+nms(K,r.po)])+"<div>"};
+K.ban=function(){var r=K.res;if(!r.q)r.q=[].concat(r.direct,r.resv,r.po);return"</div>"+listCard("🎟️ Clasificados a la "+o.cup+" (24)",["Ganadores de grupo y mejores segundos: "+nms(K,r.direct),(r.resv.length?"Anfitriones con lugar reservado: "+nms(K,r.resv):"Los anfitriones no necesitaron el lugar reservado."),"Por el repechaje: "+nms(K,r.po)])+"<div>"};
 return K}
 
 // ---------- torneo final genérico: grupos de 4 + eliminación ----------
-// cfg: {teams, ng, hosts:[nombres], pot1:[nombres], adv3:cuántos terceros pasan, third:bool, cons}
-function finals(K,cfg){var ids=K.T.map(function(_,i){return i}),res=K.res,H=(cfg.hosts||[]).map(function(n){return sidx(K,n)}).filter(function(i){return i>=0});H.forEach(function(h){K.hosts[h]=1});
+// cfg: {groups (grupos ya sorteados, opcional), ng, hosts:[nombres], pot1:[nombres], adv3:cuántos terceros pasan, third:bool, cons}
+function finals(K,cfg){K.imp=cfg.imp||35;var ids=K.T.map(function(_,i){return i}),res=K.res,H=(cfg.hosts||[]).map(function(n){return sidx(K,n)}).filter(function(i){return i>=0});H.forEach(function(h){K.hosts[h]=1});
 var p1=(cfg.pot1||[]).map(function(n){return sidx(K,n)}).filter(function(i){return i>=0}),rest=ids.filter(function(i){return p1.indexOf(i)<0}).sort(function(a,b){return K.T[b].s-K.T[a].s}),ord1=p1.concat(rest);
-var G=drawGroups(K,ord1,cfg.ng,cfg.cons),gof={};G.forEach(function(g,i){g.forEach(function(t){gof[t]=i})});res.G=G;
+var G=cfg.groups?cfg.groups.map(function(g){return g.map(function(n){return sidx(K,n)})}):drawGroups(K,ord1,cfg.ng,cfg.cons),gof={};if(!cfg.groups&&H.length){var hg=-1;G.forEach(function(g,i){if(hg<0&&g.indexOf(H[0])>=0)hg=i});if(hg>0){var tg0=G[0];G[0]=G[hg];G[hg]=tg0}}G.forEach(function(g,i){g.forEach(function(t){gof[t]=i})});res.G=G;
 var a3=cfg.adv3||0;gtabs(K,G,G.map(function(_,i){return"Grupo "+GL[i]}),function(k){return k<2?"q":k==2&&a3?"rd":""});
 K.leg="🟩 Los dos primeros de cada grupo pasan"+(a3?" · 🟦 también los "+a3+" mejores terceros":"")+". Partidos en cancha neutral"+(H.length?" (los anfitriones juegan de local)":"")+".";
 var st=[function(){return grpRounds(K,G,0,0,1)},
@@ -474,98 +483,282 @@ st.push(function(){var f=lastR(K).ms[0];res.champ=f.w;res.ru=f.l;if(cfg.third){v
 staged(K,st);
 K.ban=function(){return chip("🏆","Campeón",gn(K,res.champ))+chip("🥈","Subcampeón",gn(K,res.ru))+(res.third!=null?chip("🥉","Tercer puesto",gn(K,res.third)):"")};return K}
 
-// ---------- EUROCOPA 2028 (Reino Unido e Irlanda) ----------
-function mkEU(){var EQ=GC[11],q=EQ.res.q.map(function(i){return NTt(EQ.T[i].n)}),K=mkSK("EU","Eurocopa 2028",q,["Grupos","Octavos","Cuartos","Semis","Final"]);
-var h=EHOST.filter(function(n){return sidx(K,n)>=0}),p1=h.concat(q.slice().sort(function(a,b){return b.s-a.s}).map(function(t){return t.en}).filter(function(n){return h.indexOf(n)<0})).slice(0,6);
-return finals(K,{ng:6,hosts:h,pot1:p1,adv3:4,ko:16})}
 
-// ---------- COPA AMÉRICA 2028 (Estados Unidos) ----------
-function mkCA(){var tm=confT("S").concat(confT("N").slice(0,6)),K=mkSK("CA","Copa América 2028",tm,["Grupos","Cuartos","Semis","Final"]);
-var p1=["USA","Argentina"].concat(tm.filter(function(t){return t.en!="USA"&&t.en!="Argentina"}).slice(0,2).map(function(t){return t.en}));
-return finals(K,{ng:4,hosts:["USA"],pot1:p1,ko:8,third:1,qf:function(O){K.sd={};var p=[[O[0][0],O[1][1]],[O[1][0],O[0][1]],[O[2][0],O[3][1]],[O[3][0],O[2][1]]];p.forEach(function(x,i){K.sd[x[0]]=i;K.sd[x[1]]=4+i});return[p[0],p[2],p[1],p[3]]}})}
+// ---------- EUROCOPA (2028 Reino Unido e Irlanda · 2032 Italia y Turquía) ----------
+function mkEUf(o){var EQ=GC[o.q],q=EQ.res.q.map(function(i){return NTt(EQ.T[i].n)}),K=mkSK(o.id,o.full,q,["Grupos","Octavos","Cuartos","Semis","Final"]);
+var h=o.hosts.filter(function(n){return sidx(K,n)>=0}),p1=h.concat(q.slice().sort(function(a,b){return b.s-a.s}).map(function(t){return t.en}).filter(function(n){return h.indexOf(n)<0})).slice(0,6);
+return finals(K,{ng:6,hosts:h,pot1:p1,adv3:4,ko:16,imp:38})}
 
-// ---------- ELIMINATORIAS MUNDIAL 2030 ----------
-// cupos (como en 2026, con los 6 anfitriones dentro de sus confederaciones): UEFA 16 (2 anfitriones), CAF 9 (Marruecos), Conmebol 6 (3 anfitriones),
-// AFC 8, Concacaf 6, OFC 1 y 2 por el repechaje intercontinental
+// ---------- COPA ORO (Concacaf) ----------
+// 2 grupos de 8. Cada uno juega 4 partidos: contra el otro equipo de su mismo bombo y contra uno de cada uno de los otros 3 bombos.
+// Pasan los 4 primeros de cada grupo a cuartos (1A-4B, 2B-3A, 1B-4A, 2A-3B). También da los 6 lugares de la Concacaf en la Copa América.
+// o: {id, full, teams: [selecciones], hosts, guest: nombre del invitado (no puede ir a la Copa América)}
+function mkGCf(o){var tm=o.teams.slice().sort(function(a,b){return b.s-a.s}),K=mkSK(o.id,o.full,tm,["Grupos","Cuartos","Semis","Final"]),res=K.res;K.imp=35;
+(o.hosts||[]).forEach(function(n){var i=sidx(K,n);if(i>=0)K.hosts[i]=1});
+var B=[[],[]];for(var b=0;b<4;b++){var p=shufA([4*b,4*b+1,4*b+2,4*b+3]);B[0].push([p[0],p[1]]);B[1].push([p[2],p[3]])}
+var G=B.map(function(g){return[].concat.apply([],g)});res.G=G;
+gtabs(K,G,["Grupo A","Grupo B"],function(k){return k<4?"q":""});
+K.leg="🟩 Los 4 primeros de cada grupo pasan a cuartos. Cada selección juega 4 partidos: contra el otro equipo de su bombo y contra uno de cada bombo restante (no contra todos). Cancha neutral"+((o.hosts||[]).length?" (los anfitriones juegan de local)":"")+".";
+var md=function(i){var ms=[];B.forEach(function(g){if(i==0)g.forEach(function(x){ms.push([x[0],x[1]])});else{var pr=i==1?[[0,1],[2,3]]:i==2?[[0,2],[1,3]]:[[0,3],[1,2]];pr.forEach(function(q){var a=g[q[0]],c=g[q[1]];if(i==2)ms.push([a[0],c[1]],[a[1],c[0]]);else ms.push([a[0],c[0]],[a[1],c[1]])})}});return mkR("Fecha "+(i+1),0,orient(K,ms),0,1)};
+staged(K,[function(){return[md(0),md(1),md(2),md(3)]},
+function(){var A=ord(K,G[0]),Bo=ord(K,G[1]);res.A=A;res.B=Bo;K.sd={};[A[0],Bo[0],A[1],Bo[1],A[2],Bo[2],A[3],Bo[3]].forEach(function(x,i){K.sd[x]=i});
+return koR(K,"Cuartos de final",1,[[A[0],Bo[3]],[Bo[1],A[2]],[Bo[0],A[3]],[A[1],Bo[2]]],1)},
+function(){var R=lastR(K);res.qfL=losOf(R);res.sf=winsOf(R);return[konN(K,R,2)]},
+function(){return[konN(K,lastR(K),3)]},
+function(){var f=lastR(K).ms[0];res.champ=f.w;res.ru=f.l;
+// los 6 de la Copa América: los semifinalistas de la Concacaf y los mejores eliminados en cuartos (sin el invitado)
+var cc=function(i){return K.T[i].c=="N"},semi=res.sf.filter(cc),lo=rkX(K,res.qfL.filter(cc));res.ca=semi.concat(lo.slice(0,6-semi.length));return null}]);
+K.ban=function(){return chip("🏆","Campeón de la Copa Oro",gn(K,res.champ))+chip("🥈","Subcampeón",gn(K,res.ru))+"</div>"+(o.ca?listCard("🎟️ Clasificados a la "+o.ca+" (6 de la Concacaf)",["Semifinalistas: "+nms(K,res.sf.filter(function(i){return K.T[i].c=="N"})),"Mejores eliminados en cuartos: "+nms(K,res.ca.filter(function(i){return res.sf.indexOf(i)<0}))]):"")+"<div>"};return K}
+
+// ---------- CLASIFICACIÓN COPA ORO 2027: los Prelims (marzo 2027) ----------
+// Ya están en la Copa Oro: los ganadores de cuartos de la Liga A (Canadá, México, Panamá y EE.UU.), los ganadores de grupo de la Liga B
+// (Cuba, Guyana, Santa Lucía y San Vicente y las Granadinas) y el invitado Arabia Saudita. Faltan 7 lugares: 7 llaves de ida y vuelta (el mejor rankeado define de local).
+var GC27D=["Canada","Mexico","Panama","USA","Cuba","Guyana","Saint Lucia","Saint Vincent and the Grenadines"],GC27P=[["Aruba","Jamaica"],["Puerto Rico","Costa Rica"],["Nicaragua","Haiti"],["French Guiana","Honduras"],["Dominican Republic","Guatemala"],["El Salvador","Curaçao"],["Trinidad and Tobago","Suriname"]];
+function mkGQ27(){var tm=[];GC27P.forEach(function(p){tm.push(NTt(p[0]),NTt(p[1]))});var K=mkSK("GQ","Clasificación Copa Oro 2027",tm,["Prelims"]),res=K.res;K.imp=25;
+K.note=listCard("✅ Ya clasificados a la Copa Oro 2027",["Liga A de la Nations League de la Concacaf (ganadores de cuartos): "+["Canada","Mexico","Panama","USA"].map(function(n){return"<b>"+NTX[n].n+"</b>"}).join(", "),"Liga B (ganadores de grupo): "+["Cuba","Guyana","Saint Lucia","Saint Vincent and the Grenadines"].map(function(n){return"<b>"+NTX[n].n+"</b>"}).join(", "),"Invitado: <b>Arabia Saudita</b>","Los 7 lugares que faltan salen de estos Prelims (marzo de 2027)."]);
+staged(K,[function(){return twoR("Prelims",0,GC27P.map(function(p){return[sidx(K,p[0]),sidx(K,p[1])]}))},function(){res.q=winsOf(lastR(K));return null}]);
+K.ban=function(){return chipL("🎟️","Clasificados a la Copa Oro",res.q,K)};return K}
+function mkGC27(){var tm=GC27D.map(NTt).concat([NTt("Saudi Arabia")]),Q=GC[23];Q.res.q.forEach(function(i){tm.push(NTt(Q.T[i].n))});return mkGCf({id:"GC",full:"Copa Oro 2027 · Estados Unidos y Canadá",teams:tm,hosts:["USA","Canada"],ca:"Copa América 2028"})}
+
+// ---------- CLASIFICACIÓN COPA ORO 2031 (simplificada, como la Nations League de la Concacaf) ----------
+// Liga A: los 16 mejores en 4 grupos de 4 (ida y vuelta): los 2 primeros van a la Copa Oro; 3º y 4º, a los Prelims.
+// Liga B: el resto en 4 grupos (una rueda): los ganadores y los 4 mejores segundos van a los Prelims. Prelims: 8 llaves de ida y vuelta.
+function mkGQ31(){var tm=confT("N"),K=mkSK("GQ31","Clasificación Copa Oro 2031",tm,["Liga A","Liga B","Prelims"]),ids=tm.map(function(_,i){return i}),res=K.res;K.imp=25;
+var GA=drawGroups(K,ids.slice(0,16),4),GB=drawGroups(K,ids.slice(16),4);
+K.tabs=GA.map(function(g,i){return{t:"Liga A · Grupo "+GL[i],ids:g,cl:function(k){return k<2?"q":"rd"}}}).concat(GB.map(function(g,i){return{t:"Liga B · Grupo "+GL[i],ids:g,cl:function(k){return k==0?"rd":""}}}));
+K.tg=[{t:"Liga A",f:[0,1,2,3],leg:"🟩 Los 2 primeros de cada grupo van a la Copa Oro · 🟦 3º y 4º juegan los Prelims"},{t:"Liga B",f:[4,5,6,7],leg:"🟦 Los ganadores de grupo y los 4 mejores segundos juegan los Prelims"}];
+staged(K,[function(){return grpRounds(K,GA,1,0,0,function(i){return"Liga A · fecha "+(i+1)})},function(){return grpRounds(K,GB,0,1,0,function(i){return"Liga B · fecha "+(i+1)})},
+function(){var OA=GA.map(function(g){return ord(K,g)}),OB=GB.map(function(g){return ord(K,g)});res.direct=[];var pre=[];OA.forEach(function(x){res.direct.push(x[0],x[1]);pre.push(x[2],x[3])});
+OB.forEach(function(x){pre.push(x[0])});pre=pre.concat(rkX(K,OB.map(function(x){return x[1]})).slice(0,4));pre.sort(byS(K));K.sd={};pre.forEach(function(x,i){K.sd[x]=i});
+return twoR("Prelims",2,[0,1,2,3,4,5,6,7].map(function(i){return[pre[15-i],pre[i]]}))},
+function(){res.q=res.direct.concat(winsOf(lastR(K)));return null}]);
+K.ban=function(){return"</div>"+listCard("🎟️ Clasificados a la Copa Oro 2031 (16)",["Liga A: "+nms(K,res.direct),"Por los Prelims: "+nms(K,res.q.filter(function(i){return res.direct.indexOf(i)<0}))])+"<div>"};return K}
+function mkGC31(){var Q=GC[33],tm=Q.res.q.map(function(i){return NTt(Q.T[i].n)});return mkGCf({id:"GC31",full:"Copa Oro 2031 · Estados Unidos",teams:tm,hosts:["USA"],ca:"Copa América 2032"})}
+
+// ---------- COPA AMÉRICA (2028 Estados Unidos · 2032 sede a definir): 10 de Conmebol + 6 de la Concacaf que salen de la Copa Oro ----------
+function mkCAf(o){var Gd=GC[o.g],cq=Gd.res.ca.map(function(i){return NTt(Gd.T[i].n)}),tm=confT("S").concat(cq),K=mkSK(o.id,o.full,tm,["Grupos","Cuartos","Semis","Final"]);
+var h=(o.hosts||[]).filter(function(n){return sidx(K,n)>=0}),p1=h.concat(tm.slice().sort(function(a,b){return b.s-a.s}).map(function(t){return t.en}).filter(function(n){return h.indexOf(n)<0})).slice(0,4);
+return finals(K,{ng:4,hosts:h,pot1:p1,ko:8,third:1,imp:38,qf:function(O){K.sd={};var p=[[O[0][0],O[1][1]],[O[1][0],O[0][1]],[O[2][0],O[3][1]],[O[3][0],O[2][1]]];p.forEach(function(x,i){K.sd[x[0]]=i;K.sd[x[1]]=4+i});return[p[0],p[2],p[1],p[3]]}})}
+
+// ---------- COPA AFRICANA ----------
+// Clasificación 2027 con las tablas reales después de la fecha 4 (noviembre 2026). Se juegan las fechas 5 y 6 (marzo 2027).
+// [grupo, [equipo, puntos, diferencia de gol] en orden, partidos de la fecha 3 (los de la fecha 4 son la revancha), anfitrión]
+var AFQD=[["A",[["Morocco",12,9],["Gabon",6,1],["Niger",3,-6],["Lesotho",3,-4]],[["Morocco","Niger"],["Gabon","Lesotho"]]],
+["B",[["Angola",10,5],["Egypt",8,10],["Malawi",4,-6],["South Sudan",0,-9]],[["Egypt","Malawi"],["Angola","South Sudan"]]],
+["C",[["Ivory Coast",10,5],["Gambia",7,2],["Ghana",6,-1],["Somalia",0,-6]],[["Ghana","Somalia"],["Ivory Coast","Gambia"]]],
+["D",[["South Africa",10,7],["Guinea",9,3],["Kenya",2,-2],["Eritrea",1,-8]],[["Guinea","Eritrea"],["South Africa","Kenya"]],"Kenya"],
+["E",[["DR Congo",10,5],["Zimbabwe",7,3],["Equatorial Guinea",4,-4],["Sierra Leone",1,-4]],[["DR Congo","Sierra Leone"],["Equatorial Guinea","Zimbabwe"]]],
+["F",[["Benin",10,5],["Burkina Faso",10,4],["Mauritania",3,-2],["Central African Republic",0,-7]],[["Benin","Central African Republic"],["Burkina Faso","Mauritania"]]],
+["G",[["Cameroon",10,7],["Comoros",7,0],["Namibia",3,-5],["Congo",2,-2]],[["Cameroon","Namibia"],["Comoros","Congo"]]],
+["H",[["Uganda",6,1],["Libya",5,1],["Botswana",4,0],["Tunisia",3,-2]],[["Tunisia","Libya"],["Uganda","Botswana"]],"Uganda"],
+["I",[["Algeria",7,0],["Togo",6,1],["Zambia",5,0],["Burundi",3,-1]],[["Zambia","Burundi"],["Algeria","Togo"]]],
+["J",[["Senegal",10,6],["Mozambique",7,3],["Sudan",3,-7],["Ethiopia",3,-2]],[["Senegal","Sudan"],["Mozambique","Ethiopia"]]],
+["K",[["Mali",12,6],["Rwanda",6,0],["Liberia",3,-3],["Cape Verde",3,-3]],[["Cape Verde","Liberia"],["Mali","Rwanda"]]],
+["L",[["Guinea-Bissau",10,7],["Nigeria",7,0],["Tanzania",2,-4],["Madagascar",2,-3]],[["Madagascar","Guinea-Bissau"],["Nigeria","Tanzania"]],"Tanzania"]];
+// ganados/empatados/perdidos que cierran con los puntos (las fuentes solo dan puntos y diferencia)
+function wdl(rows,n){var C=rows.map(function(r){var o=[];for(var w=0;w<=n;w++){var d=r[1]-3*w;if(d>=0&&w+d<=n)o.push([w,d,n-w-d])}o.sort(function(a,b){return a[1]-b[1]});return o});
+var best=null;(function go(i,acc){if(best)return;if(i==rows.length){var W=0,L=0,D=0;acc.forEach(function(x){W+=x[0];L+=x[2];D+=x[1]});if(W==L&&D%2==0)best=acc.slice();return}C[i].forEach(function(c){acc.push(c);go(i+1,acc);acc.pop()})})(0,[]);return best||C.map(function(c){return c[0]})}
+function mkAFQ27(){var tm=[],G=[],HO={};AFQD.forEach(function(g){var ids=[];g[1].forEach(function(r){ids.push(tm.length);tm.push(NTt(r[0]))});G.push(ids)});
+var K=mkSK("AFQ","Clasificación Copa Africana 2027",tm,["Fecha 5","Fecha 6"]),res=K.res;K.imp=25;
+AFQD.forEach(function(g,k){var W=wdl(g[1],4);g[1].forEach(function(r,j){var S=K.S[G[k][j]],gf=Math.max(r[2],0)+3+(j<2?1:0);S.pj=4;S.g=W[j][0];S.e=W[j][1];S.p=W[j][2];S.pt=r[1];S.gf=gf;S.gc=gf-r[2]});if(g[3])HO[k]=sidx(K,g[3])});
+var cl=function(k){return function(p,l,i){var h=HO[k];if(h==null)return p<2?"q":"";if(i==h)return"hq";var o=ord(K,G[k]).filter(function(x){return x!=h});return o[0]==i?"q":""}};
+K.tabs=AFQD.map(function(g,k){return{t:"Grupo "+g[0]+(g[3]?" ("+NTX[g[3]].n+" anfitrión)":""),ids:G[k],cl:cl(k)}});
+var lg="🟩 Los 2 primeros de cada grupo van a la Copa Africana. ⭐ Kenia, Uganda y Tanzania ya están clasificados como anfitriones: en sus grupos pasa solo el mejor de los otros tres. Tablas reales después de la fecha 4 (17 de noviembre).";
+K.tg=[{t:"Grupos A a F",f:[0,1,2,3,4,5],leg:lg},{t:"Grupos G a L",f:[6,7,8,9,10,11],leg:lg}];
+// fechas 5 y 6: las otras dos combinaciones de rivales (la fecha 3 y la 4 fueron entre los mismos)
+var M=[[[0,1],[2,3]],[[0,2],[1,3]],[[0,3],[1,2]]],f5=[],f6=[];
+AFQD.forEach(function(g,k){var id=G[k],a=sidx(K,g[2][0][0]),b=sidx(K,g[2][0][1]),pa=id.indexOf(a),pb=id.indexOf(b),rem=M.filter(function(m){return!m.some(function(p){return p.indexOf(pa)>=0&&p.indexOf(pb)>=0})});rem=shufA(rem);
+var mk=function(m){return m.map(function(p){var x=id[p[0]],y=id[p[1]];return Math.random()<.5?[x,y]:[y,x]})};f5=f5.concat(mk(rem[0]));f6=f6.concat(mk(rem[1]))});
+staged(K,[function(){return[mkR("Fecha 5",0,f5,0,0),mkR("Fecha 6",1,f6,0,0)]},function(){res.q=[];AFQD.forEach(function(g,k){var h=HO[k],o=ord(K,G[k]);if(h!=null){res.q.push(h);res.q.push(o.filter(function(x){return x!=h})[0])}else res.q.push(o[0],o[1])});return null}]);
+K.ban=function(){return"</div>"+listCard("🎟️ Clasificados a la Copa Africana 2027 (24)",[nms(K,res.q)])+"<div>"};return K}
+// Clasificación 2032 (simplificada): ronda previa de ida y vuelta para los 12 de menor ranking, después 12 grupos de 4: pasan los 2 primeros
+function mkAFQ32(){var tm=confT("F"),n=tm.length,k1=n-48,K=mkSK("AFQ32","Clasificación Copa Africana 2032",tm,["Ronda previa","Grupos"]),ids=tm.map(function(_,i){return i}),res=K.res,top=ids.slice(0,n-2*k1),low=ids.slice(n-2*k1),G;K.imp=25;
+K.leg="Ronda previa: los "+2*k1+" de menor ranking, ida y vuelta";
+staged(K,[function(){var l=shufA(low);return twoR("Ronda previa",0,l.slice(0,k1).map(function(x,i){return[l[k1+i],x]}))},
+function(){var p=top.concat(winsOf(lastR(K))).sort(byS(K));G=drawGroups(K,p,12);newS(K);gtabs(K,G,G.map(function(_,i){return"Grupo "+GL[i]}),function(k){return k<2?"q":""});
+K.tg=[{t:"Grupos A a F",f:[0,1,2,3,4,5],leg:"🟩 Los 2 primeros de cada grupo van a la Copa Africana 2032"},{t:"Grupos G a L",f:[6,7,8,9,10,11],leg:"🟩 Los 2 primeros de cada grupo van a la Copa Africana 2032"}];return grpRounds(K,G,1,1,0)},
+function(){res.q=[];G.forEach(function(g){var o=ord(K,g);res.q.push(o[0],o[1])});return null}]);
+K.ban=function(){return"</div>"+listCard("🎟️ Clasificados a la Copa Africana 2032 (24)",[nms(K,res.q)])+"<div>"};return K}
+// torneo final: 24 equipos, 6 grupos de 4, pasan los 2 primeros y los 4 mejores terceros
+function mkAFf(o){var Q=GC[o.q],q=Q.res.q.map(function(i){return NTt(Q.T[i].n)}),K=mkSK(o.id,o.full,q,["Grupos","Octavos","Cuartos","Semis","Final"]);
+var h=(o.hosts||[]).filter(function(n){return sidx(K,n)>=0}),p1=h.concat(q.slice().sort(function(a,b){return b.s-a.s}).map(function(t){return t.en}).filter(function(n){return h.indexOf(n)<0})).slice(0,6);
+return finals(K,{ng:6,hosts:h,pot1:p1,adv3:4,ko:16,third:1,imp:35})}
+
+// ---------- COPA ASIÁTICA ----------
+// 2027 en Arabia Saudita: la clasificación ya terminó (marzo 2026) y el sorteo se hizo el 9 de mayo de 2026: se usan los grupos reales
+var AC27G=[["Saudi Arabia","Oman","Palestine","Kuwait"],["Uzbekistan","Jordan","Bahrain","North Korea"],["Iran","Syria","China","Kyrgyzstan"],["Australia","Iraq","Tajikistan","Singapore"],["South Korea","United Arab Emirates","Vietnam","Yemen"],["Japan","Qatar","Thailand","Indonesia"]];
+function mkAC27(){var tm=[];AC27G.forEach(function(g){g.forEach(function(n){tm.push(NTt(n))})});var K=mkSK("AC","Copa Asiática 2027",tm,["Grupos","Octavos","Cuartos","Semis","Final"]);
+return finals(K,{groups:AC27G,hosts:["Saudi Arabia"],adv3:4,ko:16,imp:35})}
+// Clasificación 2032 (simplificada, como la de 2027): ronda previa, 2ª ronda de 9 grupos de 4 (pasan los 2 primeros) y 3ª ronda para 3º y 4º (6 grupos de 3: pasa el ganador)
+function mkASQ32(){var tm=confT("A"),n=tm.length,k1=n-36,K=mkSK("ASQ32","Clasificación Copa Asiática 2032",tm,["Ronda previa","2ª ronda","3ª ronda"]),ids=tm.map(function(_,i){return i}),res=K.res,top=ids.slice(0,n-2*k1),low=ids.slice(n-2*k1),G2,G3;K.imp=25;
+K.leg="Ronda previa: los "+2*k1+" de menor ranking, ida y vuelta";
+staged(K,[function(){var l=shufA(low);return twoR("Ronda previa",0,l.slice(0,k1).map(function(x,i){return[l[k1+i],x]}))},
+function(){var p=top.concat(winsOf(lastR(K))).sort(byS(K));G2=drawGroups(K,p,9);newS(K);gtabs(K,G2,G2.map(function(_,i){return"2ª ronda · Grupo "+GL[i]}),function(k){return k<2?"q":"rd"});K.leg="🟩 Los 2 primeros de cada grupo van a la Copa Asiática · 🟦 3º y 4º juegan la 3ª ronda";return grpRounds(K,G2,1,1,0,function(i){return"2ª ronda · fecha "+(i+1)})},
+function(){res.q=[];var p=[];G2.forEach(function(g){var o=ord(K,g);res.q.push(o[0],o[1]);p.push(o[2],o[3])});p.sort(byS(K));G3=drawGroups(K,p,6);newS(K);gtabs(K,G3,G3.map(function(_,i){return"3ª ronda · Grupo "+GL[i]}),function(k){return k==0?"q":""});K.leg="🟩 El ganador de cada grupo va a la Copa Asiática";return grpRounds(K,G3,1,2,0,function(i){return"3ª ronda · fecha "+(i+1)})},
+function(){G3.forEach(function(g){res.q.push(ord(K,g)[0])});return null}]);
+K.ban=function(){return"</div>"+listCard("🎟️ Clasificados a la Copa Asiática 2032 (24)",[nms(K,res.q)])+"<div>"};return K}
+function mkAC32(){var Q=GC[32],q=Q.res.q.map(function(i){return NTt(Q.T[i].n)}),K=mkSK("AC32","Copa Asiática 2032",q,["Grupos","Octavos","Cuartos","Semis","Final"]);
+return finals(K,{ng:6,pot1:q.slice().sort(function(a,b){return b.s-a.s}).slice(0,6).map(function(t){return t.en}),adv3:4,ko:16,imp:35})}
+
+// ---------- COPA DE OCEANÍA (Copa de Naciones de la OFC): las 8 mejores, 2 grupos de 4, semis, tercer puesto y final ----------
+// el ranking FIFA subestima a Nueva Zelanda dentro de Oceanía (casi no juega partidos que sumen contra rivales de la OFC): en las competencias de la OFC juega con +200 puntos
+function ofcNZ(K){var i=sidx(K,"New Zealand");if(i>=0)K.E[i]+=20}
+function mkOCf(o){var tm=confT("O").slice(0,8),K=mkSK(o.id,o.full,tm,["Grupos","Semis","Final"]);ofcNZ(K);return finals(K,{ng:2,pot1:[tm[0].en,tm[1].en],ko:4,third:1,imp:30})}
+
+// ---------- ELIMINATORIAS DEL MUNDIAL ----------
+// cupos de un Mundial de 48 (como en 2026): UEFA 16, CAF 9, AFC 8, Conmebol 6, Concacaf 6, OFC 1 y 2 por el repechaje. Los anfitriones salen del cupo de su confederación.
+// 2030: España, Portugal y Marruecos (y Argentina, Uruguay y Paraguay por el centenario) · 2034: Arabia Saudita
 var WHOST=["Spain","Portugal","Morocco","Argentina","Uruguay","Paraguay"];
-function mkWS(){var tm=confT("S"),K=mkSK("WS","Eliminatorias Sudamericanas",tm,["Todos contra todos"]),ids=tm.map(function(_,i){return i}),H=["Argentina","Uruguay","Paraguay"].map(function(n){return sidx(K,n)});
+function mkWSf(o){var tm=confT("S"),K=mkSK(o.id,o.full,tm,["Todos contra todos"]),ids=tm.map(function(_,i){return i}),H=(o.hosts||[]).map(function(n){return sidx(K,n)});K.imp=25;
 var nh=function(){return ord(K,ids).filter(function(i){return H.indexOf(i)<0})};
-K.tabs=[{t:"Tabla general",ids:ids,cl:function(k,l,i){if(H.indexOf(i)>=0)return"hq";var o=nh(),p=o.indexOf(i);return p<3?"q":p==3?"rd":""}}];
-K.leg="⭐ Argentina, Uruguay y Paraguay ya están clasificados como anfitriones, pero juegan igual · 🟩 los 3 mejores del resto van al Mundial · 🟦 el 4º va al repechaje intercontinental";
-staged(K,[function(){return grpRounds(K,[ids],1,0,0)},function(){var o=nh();K.res.q=o.slice(0,3);K.res.po=[o[3]];return null}]);
+K.tabs=[{t:"Tabla general",ids:ids,cl:function(k,l,i){if(H.indexOf(i)>=0)return"hq";var p=nh().indexOf(i);return p<o.nq?"q":p==o.nq?"rd":""}}];
+K.leg=(H.length?"⭐ "+o.hosts.map(function(n){return NTX[n].n}).join(", ")+" ya están clasificados como anfitriones, pero juegan igual · ":"")+"🟩 "+(H.length?"los "+o.nq+" mejores del resto":"los "+o.nq+" primeros")+" van al Mundial · 🟦 el "+(o.nq+1)+"º va al repechaje intercontinental";
+staged(K,[function(){return grpRounds(K,[ids],1,0,0)},function(){var x=nh();K.res.q=x.slice(0,o.nq);K.res.po=[x[o.nq]];return null}]);
 K.ban=function(){return chipL("🎟️","Clasificados al Mundial",K.res.q,K)+chipL("🔁","Repechaje intercontinental",K.res.po,K)};return K}
-function mkWE(){var tm=confT("E",["Spain","Portugal"]),K=mkSK("WE","Eliminatorias europeas",tm,["Grupos","Repechaje"]),ids=tm.map(function(_,i){return i});
-var G=drawGroups(K,ids,12),res=K.res;gtabs(K,G,G.map(function(_,i){return"Grupo "+GL[i]}),function(k){return k==0?"q":k==1?"rd":""});
-K.leg="España y Portugal ya están clasificados como anfitriones · 🟩 los 12 primeros van al Mundial · 🟦 los 8 mejores segundos juegan el repechaje (2 caminos, 2 lugares)";
+// Europa: 12 grupos; los ganadores van al Mundial. 2030: los 8 mejores segundos juegan 2 caminos (2 lugares). 2034: los 12 segundos y los 4 mejores terceros juegan 4 caminos (4 lugares).
+function mkWEf(o){var tm=confT("E",o.ex||[]),K=mkSK(o.id,o.full,tm,["Grupos","Repechaje"]),ids=tm.map(function(_,i){return i});K.imp=25;
+var G=drawGroups(K,ids,12),res=K.res,np=o.np;gtabs(K,G,G.map(function(_,i){return"Grupo "+GL[i]}),function(k){return k==0?"q":k==1&&np==4?"rd":k==1?"rd":""});
+K.leg=(o.ex&&o.ex.length?o.ex.map(function(n){return NTX[n].n}).join(" y ")+" ya están clasificados como anfitriones · ":"")+"🟩 los 12 primeros van al Mundial · 🟦 "+(np==4?"los 12 segundos y los 4 mejores terceros juegan el repechaje (4 caminos, 4 lugares)":"los 8 mejores segundos juegan el repechaje (2 caminos, 2 lugares)");
 staged(K,[function(){return grpRounds(K,G,1,0,0)},
-function(){var O=G.map(function(g){return ord(K,g)});res.W=O.map(function(o){return o[0]});var R2=rkX(K,O.map(function(o){return o[1]})).slice(0,8);K.sd={};R2.forEach(function(x,i){K.sd[x]=i});
-return koR(K,"Repechaje · semifinales",1,[[R2[0],R2[7]],[R2[3],R2[4]],[R2[1],R2[6]],[R2[2],R2[5]]],0)},
-function(){var w=winsOf(lastR(K));return koR(K,"Repechaje · finales",1,[bm(K,w[0],w[1]),bm(K,w[2],w[3])],0)},
+function(){var O=G.map(function(g){return ord(K,g)});res.W=O.map(function(x){return x[0]});var P=np==4?rkX(K,O.map(function(x){return x[1]})).concat(rkX(K,O.map(function(x){return x[2]})).slice(0,4)):rkX(K,O.map(function(x){return x[1]})).slice(0,8);
+K.sd={};P.forEach(function(x,i){K.sd[x]=i});var n=P.length,sf=[];for(var p=0;p<np;p++){var a=P[p],b=P[2*np-1-p],c=P[2*np+p],d=P[n-1-p];sf.push([a,d],[b,c])}
+return koR(K,"Repechaje · semifinales",1,sf,0)},
+function(){var w=winsOf(lastR(K)),f=[];for(var i=0;i<w.length;i+=2)f.push(bm(K,w[i],w[i+1]));return koR(K,"Repechaje · finales",1,f,0)},
 function(){res.q=res.W.concat(winsOf(lastR(K)));return null}]);
-K.ban=function(){return"</div>"+listCard("🎟️ Clasificados al Mundial 2030 (14 + España y Portugal)",[nms(K,K.res.q)])+"<div>"};return K}
-function mkWF(){var tm=confT("F",["Morocco"]),K=mkSK("WF","Eliminatorias africanas",tm,["Grupos","Repechaje CAF"]),ids=tm.map(function(_,i){return i});
-var G=drawGroups(K,ids,8),res=K.res;gtabs(K,G,G.map(function(_,i){return"Grupo "+GL[i]}),function(k){return k==0?"q":k==1?"rd":""});
-K.leg="Marruecos ya está clasificado como anfitrión · 🟩 los 8 primeros van al Mundial · 🟦 los 4 mejores segundos juegan el repechaje africano: el ganador va al repechaje intercontinental";
+K.ban=function(){return"</div>"+listCard("🎟️ Clasificados al Mundial "+o.yr+" ("+(12+np)+(o.ex&&o.ex.length?" + "+o.ex.map(function(n){return NTX[n].n}).join(" y "):"")+")",[nms(K,K.res.q)])+"<div>"};return K}
+// África: grupos de ida y vuelta; los ganadores van al Mundial y los 4 mejores segundos juegan el repechaje africano (el ganador va al intercontinental)
+function mkWFf(o){var tm=confT("F",o.ex||[]),K=mkSK(o.id,o.full,tm,["Grupos","Repechaje CAF"]),ids=tm.map(function(_,i){return i});K.imp=25;
+var G=drawGroups(K,ids,o.ng),res=K.res;gtabs(K,G,G.map(function(_,i){return"Grupo "+GL[i]}),function(k){return k==0?"q":k==1?"rd":""});
+K.leg=(o.ex&&o.ex.length?"Marruecos ya está clasificado como anfitrión · ":"")+"🟩 los "+o.ng+" primeros van al Mundial · 🟦 los 4 mejores segundos juegan el repechaje africano: el ganador va al repechaje intercontinental";
 staged(K,[function(){return grpRounds(K,G,1,0,0)},
-function(){var O=G.map(function(g){return ord(K,g)});res.q=O.map(function(o){return o[0]});var R2=rkX(K,O.map(function(o){return o[1]})).slice(0,4);K.sd={};R2.forEach(function(x,i){K.sd[x]=i});return koR(K,"Repechaje CAF · semifinales",1,[[R2[0],R2[3]],[R2[1],R2[2]]],1)},
+function(){var O=G.map(function(g){return ord(K,g)});res.q=O.map(function(x){return x[0]});var R2=rkX(K,O.map(function(x){return x[1]})).slice(0,4);K.sd={};R2.forEach(function(x,i){K.sd[x]=i});return koR(K,"Repechaje CAF · semifinales",1,[[R2[0],R2[3]],[R2[1],R2[2]]],1)},
 function(){var w=winsOf(lastR(K));return koR(K,"Repechaje CAF · final",1,[[w[0],w[1]]],1)},function(){res.po=winsOf(lastR(K));return null}]);
-K.ban=function(){return"</div>"+listCard("🎟️ Clasificados al Mundial 2030 (8 + Marruecos)",[nms(K,K.res.q),"🔁 Repechaje intercontinental: "+nms(K,K.res.po)])+"<div>"};return K}
-function mkWA(){var tm=confT("A"),n=tm.length,k1=n-36,K=mkSK("WA","Eliminatorias asiáticas",tm,["1ª ronda","2ª ronda","3ª ronda","4ª ronda","5ª ronda"]),ids=tm.map(function(_,i){return i}),res=K.res,top=ids.slice(0,n-2*k1),low=ids.slice(n-2*k1),G2,G3,G4;
+K.ban=function(){return"</div>"+listCard("🎟️ Clasificados al Mundial "+o.yr+" ("+o.ng+(o.ex&&o.ex.length?" + Marruecos":"")+")",[nms(K,K.res.q),"🔁 Repechaje intercontinental: "+nms(K,K.res.po)])+"<div>"};return K}
+// Asia: 5 rondas como en 2026. 2034: Arabia Saudita (anfitrión) usa uno de los 8 lugares: los ganadores de la 4ª ronda juegan la 5ª por el 7º lugar y el que pierde va al intercontinental
+function mkWAf(o){var tm=confT("A",o.ex||[]),n=tm.length,k1=n-36,K=mkSK(o.id,o.full,tm,["1ª ronda","2ª ronda","3ª ronda","4ª ronda","5ª ronda"]),ids=tm.map(function(_,i){return i}),res=K.res,top=ids.slice(0,n-2*k1),low=ids.slice(n-2*k1),G2,G3,G4,sv=!!(o.ex&&o.ex.length);K.imp=25;
 K.leg="1ª ronda: los "+2*k1+" de menor ranking, ida y vuelta";
 staged(K,[function(){var l=shufA(low);return twoR("1ª ronda",0,l.slice(0,k1).map(function(x,i){return[l[k1+i],x]}))},
-function(){var w=winsOf(lastR(K)),p=top.concat(w).sort(function(a,b){return K.T[b].s-K.T[a].s});G2=drawGroups(K,p,9);newS(K);gtabs(K,G2,G2.map(function(_,i){return"2ª ronda · Grupo "+GL[i]}),function(k){return k<2?"q":""});K.leg="🟩 Los 2 primeros de cada grupo pasan a la 3ª ronda";return grpRounds(K,G2,1,1,0,function(i){return"2ª ronda · fecha "+(i+1)})},
-function(){var q=[];G2.forEach(function(g){var o=ord(K,g);q.push(o[0],o[1])});q.sort(function(a,b){return K.T[b].s-K.T[a].s});G3=drawGroups(K,q,3);newS(K);gtabs(K,G3,G3.map(function(_,i){return"3ª ronda · Grupo "+GL[i]}),function(k){return k<2?"q":k<4?"rd":""});
+function(){var w=winsOf(lastR(K)),p=top.concat(w).sort(byS(K));G2=drawGroups(K,p,9);newS(K);gtabs(K,G2,G2.map(function(_,i){return"2ª ronda · Grupo "+GL[i]}),function(k){return k<2?"q":""});K.leg="🟩 Los 2 primeros de cada grupo pasan a la 3ª ronda";return grpRounds(K,G2,1,1,0,function(i){return"2ª ronda · fecha "+(i+1)})},
+function(){var q=[];G2.forEach(function(g){var x=ord(K,g);q.push(x[0],x[1])});q.sort(byS(K));G3=drawGroups(K,q,3);newS(K);gtabs(K,G3,G3.map(function(_,i){return"3ª ronda · Grupo "+GL[i]}),function(k){return k<2?"q":k<4?"rd":""});
 K.leg="🟩 Los 2 primeros de cada grupo van al Mundial · 🟦 3º y 4º pasan a la 4ª ronda";return grpRounds(K,G3,1,2,0,function(i){return"3ª ronda · fecha "+(i+1)})},
-function(){var p=[];res.q=[];G3.forEach(function(g){var o=ord(K,g);res.q.push(o[0],o[1]);p.push(o[2],o[3])});p.sort(function(a,b){return K.T[b].s-K.T[a].s});G4=drawGroups(K,p,2);newS(K);gtabs(K,G4,G4.map(function(_,i){return"4ª ronda · Grupo "+GL[i]}),function(k){return k==0?"q":k==1?"rd":""});
-K.leg="🟩 El ganador de cada grupo va al Mundial · 🟦 los segundos juegan la 5ª ronda (sede neutral)";return grpRounds(K,G4,0,3,1,function(i){return"4ª ronda · fecha "+(i+1)})},
-function(){var o=G4.map(function(g){return ord(K,g)});res.q.push(o[0][0],o[1][0]);return twoR("5ª ronda",4,[[o[0][1],o[1][1]]])},
-function(){res.po=winsOf(lastR(K));return null}]);
-K.ban=function(){return"</div>"+listCard("🎟️ Clasificados al Mundial 2030 (8)",[nms(K,K.res.q),"🔁 Repechaje intercontinental: "+nms(K,K.res.po)])+"<div>"};return K}
-function mkWN(){var tm=confT("N"),n=tm.length,k1=n-30,K=mkSK("WN","Eliminatorias de Concacaf",tm,["1ª ronda","2ª ronda","3ª ronda"]),ids=tm.map(function(_,i){return i}),res=K.res,top=ids.slice(0,n-2*k1),low=ids.slice(n-2*k1),G2,G3;
+function(){var p=[];res.q=[];G3.forEach(function(g){var x=ord(K,g);res.q.push(x[0],x[1]);p.push(x[2],x[3])});p.sort(byS(K));G4=drawGroups(K,p,2);newS(K);gtabs(K,G4,G4.map(function(_,i){return"4ª ronda · Grupo "+GL[i]}),function(k){return k==0?"q":k==1&&!sv?"rd":""});
+K.leg=sv?"🟩 Los ganadores de grupo juegan la 5ª ronda (ida y vuelta): el que gana va al Mundial y el que pierde, al repechaje intercontinental":"🟩 El ganador de cada grupo va al Mundial · 🟦 los segundos juegan la 5ª ronda (sede neutral)";return grpRounds(K,G4,0,3,1,function(i){return"4ª ronda · fecha "+(i+1)})},
+function(){var x=G4.map(function(g){return ord(K,g)});if(sv){var pr=[x[0][0],x[1][0]].sort(byS(K));return twoR("5ª ronda",4,[[pr[1],pr[0]]])}res.q.push(x[0][0],x[1][0]);return twoR("5ª ronda",4,[[x[0][1],x[1][1]]])},
+function(){var m=lastR(K).ms[0];if(sv){res.q.push(m.w);res.po=[m.l]}else res.po=[m.w];return null}]);
+K.ban=function(){return"</div>"+listCard("🎟️ Clasificados al Mundial "+o.yr+" ("+K.res.q.length+(sv?" + Arabia Saudita":"")+")",[nms(K,K.res.q),"🔁 Repechaje intercontinental: "+nms(K,K.res.po)])+"<div>"};return K}
+function mkWNf(o){var tm=confT("N"),n=tm.length,k1=n-30,K=mkSK(o.id,o.full,tm,["1ª ronda","2ª ronda","3ª ronda"]),ids=tm.map(function(_,i){return i}),res=K.res,top=ids.slice(0,n-2*k1),low=ids.slice(n-2*k1),G2,G3;K.imp=25;
 K.leg="1ª ronda: los "+2*k1+" de menor ranking, ida y vuelta";
 staged(K,[function(){var l=shufA(low);return twoR("1ª ronda",0,l.slice(0,k1).map(function(x,i){return[l[k1+i],x]}))},
-function(){var p=top.concat(winsOf(lastR(K))).sort(function(a,b){return K.T[b].s-K.T[a].s});G2=drawGroups(K,p,6);newS(K);gtabs(K,G2,G2.map(function(_,i){return"2ª ronda · Grupo "+GL[i]}),function(k){return k<2?"q":""});K.leg="🟩 Los 2 primeros de cada grupo pasan a la 3ª ronda (todos contra todos a una rueda)";return grpRounds(K,G2,0,1,0,function(i){return"2ª ronda · fecha "+(i+1)})},
-function(){var q=[];G2.forEach(function(g){var o=ord(K,g);q.push(o[0],o[1])});q.sort(function(a,b){return K.T[b].s-K.T[a].s});G3=drawGroups(K,q,3);newS(K);gtabs(K,G3,G3.map(function(_,i){return"3ª ronda · Grupo "+GL[i]}),function(k){return k<2?"q":k==2?"rd":""});
+function(){var p=top.concat(winsOf(lastR(K))).sort(byS(K));G2=drawGroups(K,p,6);newS(K);gtabs(K,G2,G2.map(function(_,i){return"2ª ronda · Grupo "+GL[i]}),function(k){return k<2?"q":""});K.leg="🟩 Los 2 primeros de cada grupo pasan a la 3ª ronda (todos contra todos a una rueda)";return grpRounds(K,G2,0,1,0,function(i){return"2ª ronda · fecha "+(i+1)})},
+function(){var q=[];G2.forEach(function(g){var x=ord(K,g);q.push(x[0],x[1])});q.sort(byS(K));G3=drawGroups(K,q,3);newS(K);gtabs(K,G3,G3.map(function(_,i){return"3ª ronda · Grupo "+GL[i]}),function(k){return k<2?"q":k==2?"rd":""});
 K.leg="🟩 Los 2 primeros de cada grupo van al Mundial · 🟦 los 2 mejores terceros van al repechaje intercontinental";return grpRounds(K,G3,1,2,0,function(i){return"3ª ronda · fecha "+(i+1)})},
-function(){var O=G3.map(function(g){return ord(K,g)});res.q=[];O.forEach(function(o){res.q.push(o[0],o[1])});res.po=rkX(K,O.map(function(o){return o[2]})).slice(0,2);return null}]);
-K.ban=function(){return"</div>"+listCard("🎟️ Clasificados al Mundial 2030 (6)",[nms(K,K.res.q),"🔁 Repechaje intercontinental: "+nms(K,K.res.po)])+"<div>"};return K}
-function mkWO(){var tm=confT("O"),K=mkSK("WO","Eliminatorias de Oceanía",tm,["1ª ronda","2ª ronda","Semis","Final"]),ids=tm.map(function(_,i){return i}),res=K.res,low=ids.slice(-4),top=ids.slice(0,-4),G2;
+function(){var O=G3.map(function(g){return ord(K,g)});res.q=[];O.forEach(function(x){res.q.push(x[0],x[1])});res.po=rkX(K,O.map(function(x){return x[2]})).slice(0,2);return null}]);
+K.ban=function(){return"</div>"+listCard("🎟️ Clasificados al Mundial "+o.yr+" (6)",[nms(K,K.res.q),"🔁 Repechaje intercontinental: "+nms(K,K.res.po)])+"<div>"};return K}
+function mkWOf(o){var tm=confT("O"),K=mkSK(o.id,o.full,tm,["1ª ronda","2ª ronda","Semis","Final"]),ids=tm.map(function(_,i){return i}),res=K.res,low=ids.slice(-4),top=ids.slice(0,-4),G2;K.imp=25;ofcNZ(K);
 staged(K,[function(){gtabs(K,[low],["1ª ronda"],function(k){return k==0?"q":""});K.leg="🟩 El ganador pasa a la 2ª ronda (sede neutral)";return grpRounds(K,[low],0,0,1,function(i){return"1ª ronda · fecha "+(i+1)})},
-function(){var w=ord(K,low)[0];G2=drawGroups(K,top.concat([w]).sort(function(a,b){return K.T[b].s-K.T[a].s}),2);newS(K);gtabs(K,G2,G2.map(function(_,i){return"2ª ronda · Grupo "+GL[i]}),function(k){return k<2?"q":""});K.leg="🟩 Los 2 primeros pasan a las semifinales (sede neutral)";return grpRounds(K,G2,0,1,1,function(i){return"2ª ronda · fecha "+(i+1)})},
+function(){var w=ord(K,low)[0];G2=drawGroups(K,top.concat([w]).sort(byS(K)),2);newS(K);gtabs(K,G2,G2.map(function(_,i){return"2ª ronda · Grupo "+GL[i]}),function(k){return k<2?"q":""});K.leg="🟩 Los 2 primeros pasan a las semifinales (sede neutral)";return grpRounds(K,G2,0,1,1,function(i){return"2ª ronda · fecha "+(i+1)})},
 function(){var a=ord(K,G2[0]),b=ord(K,G2[1]);return koR(K,"Semifinales",2,[[a[0],b[1]],[b[0],a[1]]],1)},
 function(){var w=winsOf(lastR(K));return koR(K,"Final",3,[[w[0],w[1]]],1)},function(){var f=lastR(K).ms[0];res.q=[f.w];res.po=[f.l];return null}]);
 K.ban=function(){return chipL("🎟️","Clasificado al Mundial",K.res.q,K)+chipL("🔁","Repechaje intercontinental",K.res.po,K)};return K}
-// repechaje intercontinental: los 2 mejores rankeados esperan en las finales
-function mkWR(){var tm=[];[14,16,17,18,19].forEach(function(m){var Q=GC[m];Q.res.po.forEach(function(i){tm.push(NTt(Q.T[i].n))})});tm.sort(function(a,b){return b.s-a.s});
-var K=mkSK("WR","Repechaje intercontinental",tm,["Semifinales","Finales"]),res=K.res;
+// repechaje intercontinental: 6 equipos; los 2 mejores rankeados esperan en las finales
+function mkWRf(o){var tm=[];o.src.forEach(function(m){var Q=GC[m];Q.res.po.forEach(function(i){tm.push(NTt(Q.T[i].n))})});tm.sort(function(a,b){return b.s-a.s});
+var K=mkSK(o.id,o.full,tm,["Semifinales","Finales"]),res=K.res;K.imp=30;
 staged(K,[function(){return koR(K,"Semifinales",0,[[2,5],[3,4]],1)},function(){var w=winsOf(lastR(K));return koR(K,"Finales",1,[[0,w[1]],[1,w[0]]],1)},function(){res.q=winsOf(lastR(K));return null}]);
 K.ban=function(){return chipL("🎟️","Clasificados al Mundial",K.res.q,K)};return K}
-// MUNDIAL 2030: 48 equipos, 12 grupos de 4; pasan los 2 primeros y los 8 mejores terceros
-function mkWM(){var tm=WHOST.map(NTt),add=function(m){var Q=GC[m];Q.res.q.forEach(function(i){tm.push(NTt(Q.T[i].n))})};[14,15,16,17,18,19,20].forEach(add);
-var K=mkSK("WM","Mundial 2030",tm,["Grupos","16avos","Octavos","Cuartos","Semis","Final"]);
-return finals(K,{ng:12,hosts:["Spain","Portugal","Morocco"],pot1:["Spain","Portugal","Morocco"].concat(tm.slice().sort(function(a,b){return b.s-a.s}).map(function(t){return t.en}).filter(function(n){return["Spain","Portugal","Morocco"].indexOf(n)<0}).slice(0,9)),adv3:8,ko:32,third:1,
+// MUNDIAL: 48 equipos, 12 grupos de 4; pasan los 2 primeros y los 8 mejores terceros
+function mkWMf(o){var tm=o.auto.map(NTt);o.src.forEach(function(m){var Q=GC[m];Q.res.q.forEach(function(i){tm.push(NTt(Q.T[i].n))})});
+var K=mkSK(o.id,o.full,tm,["Grupos","16avos","Octavos","Cuartos","Semis","Final"]);
+return finals(K,{ng:12,hosts:o.hosts,pot1:o.hosts.concat(tm.slice().sort(function(a,b){return b.s-a.s}).map(function(t){return t.en}).filter(function(n){return o.hosts.indexOf(n)<0}).slice(0,12-o.hosts.length)),adv3:8,ko:32,third:1,imp:55,
 cons:function(g,t){var c=K.T[t].c,n=g.filter(function(x){return K.T[x].c==c}).length;return c=="E"?n<2:n<1}})}
 
-// ---------- registro de competencias y navegación ----------
-var SELD={10:{nm:"Nations League",full:"Nations League 2026-27",g:"Europa",mk:mkNL,deps:[]},11:{nm:"Eliminatorias Euro",full:"Eliminatorias Eurocopa 2028",g:"Europa",mk:mkEQ,deps:[]},12:{nm:"Eurocopa 2028",full:"Eurocopa 2028 · Reino Unido e Irlanda",g:"Europa",mk:mkEU,deps:[11]},
-13:{nm:"Copa América 2028",full:"Copa América 2028 · Estados Unidos",g:"América",mk:mkCA,deps:[]},
-14:{nm:"Sudamérica",full:"Eliminatorias Mundial 2030 · Sudamérica",g:"Mundial 2030",mk:mkWS,deps:[]},15:{nm:"Europa",full:"Eliminatorias Mundial 2030 · Europa",g:"Mundial 2030",mk:mkWE,deps:[]},16:{nm:"África",full:"Eliminatorias Mundial 2030 · África",g:"Mundial 2030",mk:mkWF,deps:[]},
-17:{nm:"Asia",full:"Eliminatorias Mundial 2030 · Asia",g:"Mundial 2030",mk:mkWA,deps:[]},18:{nm:"Concacaf",full:"Eliminatorias Mundial 2030 · Concacaf",g:"Mundial 2030",mk:mkWN,deps:[]},19:{nm:"Oceanía",full:"Eliminatorias Mundial 2030 · Oceanía",g:"Mundial 2030",mk:mkWO,deps:[]},
-20:{nm:"Repechaje",full:"Repechaje intercontinental 2030",g:"Mundial 2030",mk:mkWR,deps:[14,16,17,18,19]},21:{nm:"🏆 Mundial 2030",full:"Mundial 2030 · España, Portugal y Marruecos",g:"Mundial 2030",mk:mkWM,deps:[14,15,16,17,18,19,20]}};
-var SMODE=0,SCUR=14,CMODE=0;
-function selGet(m){if(GC[m])return GC[m];var d=SELD[m];if(d.deps.every(function(x){return GC[x]&&GC[x].done})){GC[m]=d.mk();return GC[m]}return null}
+// ---------- ranking después del ciclo 2030 (para el ciclo 2034) ----------
+// Se recalcula con la fórmula del ranking FIFA (Elo) con todos los partidos del ciclo 2030, más un poco de azar por recambio de jugadores.
+// Importancia: eliminatorias 25, copas continentales 35-38 (+5 en eliminación), Mundial 55 (+5). En una definición por penales el ganador suma como 0,75 y el perdedor como 0,5.
+function calcRAT2(){var r={},r0={};NT.forEach(function(t){r[t.en]=r0[t.en]=t.s*10});
+CH[1].forEach(function(st){st.ids.forEach(function(id){var K=GC[id];if(!K||!K.sel)return;K.rounds.forEach(function(R){R.ms.forEach(function(m){if(m.gh==null)return;
+var a=NTX[K.T[m.h].n].en,b=NTX[K.T[m.a].n].en,dr=r[a]-r[b],We=1/(Math.pow(10,-dr/600)+1),W=m.gh>m.ga?1:m.gh<m.ga?0:.5;
+var Wb=1-W;if(R.ko&&!m.p&&m.leg!=1&&m.gh==m.ga&&m.w!=null){W=m.w==m.h?.75:.5;Wb=m.w==m.a?.75:.5}var I=(K.imp||25)+(R.ko?5:0),da=I*(W-We),db=I*(Wb-(1-We));
+// en la eliminación de un torneo final perder no resta (como en el ranking FIFA)
+if(R.ko&&K.imp>=35){da=Math.max(0,da);db=Math.max(0,db)}r[a]+=da;r[b]+=db})})})});
+var out={};Object.keys(r).forEach(function(k){out[k]=(r[k]+CORE.gauss()*22)/10});RAT2={src:GC[21],r:out,r0:r0};return RAT2}
+function rankCard(){if(!RAT2||RAT2.src!==GC[21])calcRAT2();var R=RAT2,L=NT.filter(function(t){return!t.nf}).map(function(t){return{t:t,s:R.r[t.en],s0:t.s}});var o0=L.slice().sort(function(a,b){return b.s0-a.s0}),p0={};o0.forEach(function(x,i){p0[x.t.en]=i+1});
+L.sort(function(a,b){return b.s-a.s});var h="<tr><th>#</th><th class='n'>Selección</th><th>Antes</th><th>Puntos</th></tr>";
+L.slice(0,40).forEach(function(x,i){var d=p0[x.t.en]-(i+1);h+="<tr><td>"+(i+1)+"</td><td class='n'>"+bg(x.t.n)+"</td><td>"+p0[x.t.en]+"º "+(d>0?"<span style='color:var(--ok,#3c9)'>▲"+d+"</span>":d<0?"<span style='color:#e66'>▼"+(-d)+"</span>":"=")+"</td><td class='p'>"+Math.round(x.s*10)+"</td></tr>"});
+return"<div class='c'><h2>📈 Ranking después del ciclo 2030 (top 40)</h2><p class='lg' style='margin:0 0 10px'>Sale de todos los partidos que jugaste en el camino al Mundial 2030, con la fórmula del ranking FIFA, y un poquito de azar por el recambio de jugadores. Esta es la fuerza de cada selección en el ciclo 2034.</p><div class='sc'><table>"+h+"</table></div></div>"}
+function ac27Card(){return"<div class='c'><h2>✅ Clasificación a la Copa Asiática 2027: ya terminó</h2><p class='lg' style='margin:0;line-height:1.9'>Se jugó de verdad entre octubre de 2023 y marzo de 2026, y el sorteo de grupos fue el 9 de mayo de 2026. Por eso la Copa Asiática 2027 se juega con los 24 clasificados y los grupos reales:<br>"+AC27G.map(function(g,i){return"<b>Grupo "+GL[i]+":</b> "+g.map(function(n){return NTX[n].n}).join(", ")}).join("<br>")+"<br>La clasificación completa se juega en el camino al Mundial 2034 (Copa Asiática 2032).</p></div>"}
+
+// ---------- registro de competencias: dos CADENAS (ciclos). Cada paso se juega cuando termina el anterior ----------
+// d: {nm, full, cy: ciclo, mk, deps (además del paso anterior), info: página informativa}
+var SELD={
+10:{nm:"Nations League",full:"Nations League 2026-27",mk:mkNL},
+11:{nm:"Clasif. Eurocopa",full:"Clasificación Eurocopa 2028",mk:function(){return mkEQf({id:"EQ",full:"Clasificación Eurocopa 2028",hosts:EHOST,nl:1,cup:"Eurocopa 2028"})}},
+22:{nm:"Clasif. Copa Africana",full:"Clasificación Copa Africana 2027",mk:mkAFQ27},
+23:{nm:"Clasif. Copa Oro",full:"Clasificación Copa Oro 2027 · Prelims",mk:mkGQ27},
+28:{nm:"Clasif. Copa Asiática",full:"Clasificación Copa Asiática 2027",info:ac27Card},
+14:{nm:"Elim. Sudamérica",full:"Eliminatorias Mundial 2030 · Sudamérica",mk:function(){return mkWSf({id:"WS",full:"Eliminatorias Sudamericanas",hosts:["Argentina","Uruguay","Paraguay"],nq:3})}},
+15:{nm:"Elim. Europa",full:"Eliminatorias Mundial 2030 · Europa",mk:function(){return mkWEf({id:"WE",full:"Eliminatorias europeas",ex:["Spain","Portugal"],np:2,yr:2030})}},
+16:{nm:"Elim. África",full:"Eliminatorias Mundial 2030 · África",mk:function(){return mkWFf({id:"WF",full:"Eliminatorias africanas",ex:["Morocco"],ng:8,yr:2030})}},
+17:{nm:"Elim. Asia",full:"Eliminatorias Mundial 2030 · Asia",mk:function(){return mkWAf({id:"WA",full:"Eliminatorias asiáticas",yr:2030})}},
+18:{nm:"Elim. Concacaf",full:"Eliminatorias Mundial 2030 · Concacaf",mk:function(){return mkWNf({id:"WN",full:"Eliminatorias de Concacaf",yr:2030})}},
+19:{nm:"Elim. Oceanía",full:"Eliminatorias Mundial 2030 · Oceanía",mk:function(){return mkWOf({id:"WO",full:"Eliminatorias de Oceanía"})}},
+24:{nm:"Copa Asiática 2027",full:"Copa Asiática 2027 · Arabia Saudita",mk:mkAC27},
+25:{nm:"Copa Africana 2027",full:"Copa Africana 2027 · Kenia, Uganda y Tanzania",mk:function(){return mkAFf({id:"AF",full:"Copa Africana 2027",q:22,hosts:["Kenya","Uganda","Tanzania"]})}},
+26:{nm:"Copa Oro 2027",full:"Copa Oro 2027 · Estados Unidos y Canadá",mk:mkGC27},
+12:{nm:"Eurocopa 2028",full:"Eurocopa 2028 · Reino Unido e Irlanda",mk:function(){return mkEUf({id:"EU",full:"Eurocopa 2028",q:11,hosts:EHOST})}},
+13:{nm:"Copa América 2028",full:"Copa América 2028 · Estados Unidos",mk:function(){return mkCAf({id:"CA",full:"Copa América 2028",g:26,hosts:["USA"]})},deps:[26]},
+27:{nm:"Copa de Oceanía 2028",full:"Copa de Oceanía 2028 (Copa de Naciones OFC)",mk:function(){return mkOCf({id:"OC",full:"Copa de Oceanía 2028"})}},
+20:{nm:"Repechaje",full:"Repechaje intercontinental 2030",mk:function(){return mkWRf({id:"WR",full:"Repechaje intercontinental 2030",src:[14,16,17,18,19]})}},
+21:{nm:"🏆 Mundial 2030",full:"Mundial 2030 · España, Portugal y Marruecos",mk:function(){return mkWMf({id:"WM",full:"Mundial 2030",auto:WHOST,hosts:["Spain","Portugal","Morocco"],src:[14,15,16,17,18,19,20]})}},
+29:{nm:"📈 Ranking 2030",full:"Ranking después del ciclo 2030",info:rankCard},
+30:{nm:"Clasif. Eurocopa",full:"Clasificación Eurocopa 2032",mk:function(){return mkEQf({id:"EQ32",full:"Clasificación Eurocopa 2032",hosts:EHOST32,nl:0,cup:"Eurocopa 2032"})}},
+31:{nm:"Clasif. Copa Africana",full:"Clasificación Copa Africana 2032",mk:mkAFQ32},
+32:{nm:"Clasif. Copa Asiática",full:"Clasificación Copa Asiática 2032",mk:mkASQ32},
+33:{nm:"Clasif. Copa Oro",full:"Clasificación Copa Oro 2031",mk:mkGQ31},
+34:{nm:"Elim. Sudamérica",full:"Eliminatorias Mundial 2034 · Sudamérica",mk:function(){return mkWSf({id:"WS34",full:"Eliminatorias Sudamericanas",nq:6})}},
+35:{nm:"Elim. Europa",full:"Eliminatorias Mundial 2034 · Europa",mk:function(){return mkWEf({id:"WE34",full:"Eliminatorias europeas",np:4,yr:2034})}},
+36:{nm:"Elim. África",full:"Eliminatorias Mundial 2034 · África",mk:function(){return mkWFf({id:"WF34",full:"Eliminatorias africanas",ng:9,yr:2034})}},
+37:{nm:"Elim. Asia",full:"Eliminatorias Mundial 2034 · Asia",mk:function(){return mkWAf({id:"WA34",full:"Eliminatorias asiáticas",ex:["Saudi Arabia"],yr:2034})}},
+38:{nm:"Elim. Concacaf",full:"Eliminatorias Mundial 2034 · Concacaf",mk:function(){return mkWNf({id:"WN34",full:"Eliminatorias de Concacaf",yr:2034})}},
+39:{nm:"Elim. Oceanía",full:"Eliminatorias Mundial 2034 · Oceanía",mk:function(){return mkWOf({id:"WO34",full:"Eliminatorias de Oceanía"})}},
+40:{nm:"Copa Oro 2031",full:"Copa Oro 2031 · Estados Unidos",mk:mkGC31},
+41:{nm:"Copa Africana 2032",full:"Copa Africana 2032 · sede a definir",mk:function(){return mkAFf({id:"AF32",full:"Copa Africana 2032",q:31})}},
+42:{nm:"Copa Asiática 2032",full:"Copa Asiática 2032 · sede a definir",mk:mkAC32},
+43:{nm:"Eurocopa 2032",full:"Eurocopa 2032 · Italia y Turquía",mk:function(){return mkEUf({id:"EU32",full:"Eurocopa 2032",q:30,hosts:EHOST32})}},
+44:{nm:"Copa América 2032",full:"Copa América 2032 · sede a definir",mk:function(){return mkCAf({id:"CA32",full:"Copa América 2032",g:40})},deps:[40]},
+45:{nm:"Copa de Oceanía 2032",full:"Copa de Oceanía 2032 (Copa de Naciones OFC)",mk:function(){return mkOCf({id:"OC32",full:"Copa de Oceanía 2032"})}},
+46:{nm:"Repechaje",full:"Repechaje intercontinental 2034",mk:function(){return mkWRf({id:"WR34",full:"Repechaje intercontinental 2034",src:[34,36,37,38,39]})}},
+47:{nm:"🏆 Mundial 2034",full:"Mundial 2034 · Arabia Saudita",mk:function(){return mkWMf({id:"WM34",full:"Mundial 2034",auto:["Saudi Arabia"],hosts:["Saudi Arabia"],src:[34,35,36,37,38,39,46]})}}};
+// las cadenas: paso 1 eliminatorias y clasificaciones → paso 2 copas → paso 3 repechaje → paso 4 Mundial
+var CH={1:[{t:"1 · Eliminatorias y clasificaciones",ids:[10,11,22,23,28,14,15,16,17,18,19]},{t:"2 · Copas",ids:[24,25,26,12,13,27]},{t:"3 · Repechaje",ids:[20]},{t:"4 · Mundial",ids:[21]}],
+2:[{t:"1 · Eliminatorias y clasificaciones",ids:[29,30,31,32,33,34,35,36,37,38,39]},{t:"2 · Copas",ids:[40,41,42,43,44,45]},{t:"3 · Repechaje",ids:[46]},{t:"4 · Mundial",ids:[47]}]};
+var CHN={1:"Camino al Mundial 2030",2:"Camino al Mundial 2034"};
+// cada competencia depende de todas las del paso anterior (el ciclo 2034 arranca cuando termina el Mundial 2030)
+[1,2].forEach(function(cy){CH[cy].forEach(function(st,si){st.ids.forEach(function(id){var d=SELD[id],prev=si?CH[cy][si-1].ids.filter(function(x){return!SELD[x].info}):cy==2?[21]:[];d.cy=cy;d.st=si;d.deps=prev.concat(d.deps||[])})})});
+var SMODE=0,SCUR=10,CMODE=0;
+function selDone(m){var d=SELD[m];return d.info?selReady(m):!!(GC[m]&&GC[m].done)}
+function selReady(m){return SELD[m].deps.every(function(x){return GC[x]&&GC[x].done})}
+function selGet(m){if(GC[m])return GC[m];var d=SELD[m];if(d.info||!selReady(m))return null;var c0=CURCY;CURCY=d.cy;if(d.cy==2&&(!RAT2||RAT2.src!==GC[21]))calcRAT2();try{GC[m]=d.mk()}finally{CURCY=c0}return GC[m]}
 // termina (simulando) una competencia y todo lo que necesita antes
-function selEnsure(m){SELD[m].deps.forEach(selEnsure);var K=selGet(m);while(!K.done)gstep(K,0);return K}
-function selMissing(m){var out=[];SELD[m].deps.forEach(function(x){if(!(GC[x]&&GC[x].done)){selMissing(x).forEach(function(y){if(out.indexOf(y)<0)out.push(y)});if(out.indexOf(x)<0)out.push(x)}});return out}
-// al reiniciar una competencia se borran las que dependen de ella
-function selReset(m){GC[m]=null;Object.keys(SELD).forEach(function(k){if(SELD[k].deps.indexOf(m)>=0&&GC[k])selReset(+k)});GC[m]=null;var K=selGet(m);tab=K&&K.tg?10:0;K?drawG(K):drawDep(m)}
-function selSw(){var d=SELD[MODE];document.getElementById("ht").textContent=d?d.full:"Selecciones";document.getElementById("b5").textContent="🎯 Partido a partido: "+(ONE?"SÍ":"NO");
-var gs=["Europa","América","Mundial 2030"],h="";gs.forEach(function(g){h+="<div class='sw'><span class='grp'>"+g+"</span>"+Object.keys(SELD).filter(function(k){return SELD[k].g==g}).map(function(k){var K=GC[k];return"<button class='"+(MODE==k?"on":"")+"' onclick='setM("+k+")'>"+SELD[k].nm+(K&&K.done?" ✓":"")+"</button>"}).join("")+"</div>"});
+function selEnsure(m){if(GC[m]&&GC[m].done)return GC[m];SELD[m].deps.forEach(selEnsure);if(SELD[m].info)return null;var K=selGet(m);while(!K.done)gstep(K,0);return K}
+function selMissing(m){var out=[],seen={};(function go(x){SELD[x].deps.forEach(function(y){if(seen[y])return;seen[y]=1;if(!(GC[y]&&GC[y].done)){go(y);out.push(y)}})})(m);return out}
+// al reiniciar una competencia se borran las que vienen después en la cadena
+function selClear(m){GC[m]=null;Object.keys(SELD).forEach(function(k){if(GC[k]&&SELD[k].deps.indexOf(m)>=0)selClear(+k)})}
+function selReset(m){if(SELD[m].info)return drawSel(m);selClear(m);var K=selGet(m);tab=K&&K.tg?10:K&&!K.tabs.length?1:0;K?drawG(K):drawDep(m)}
+function stepLocked(cy,si){return CH[cy][si].ids.some(function(id){return!SELD[id].info&&!selReady(id)})}
+function selSw(){var d=SELD[MODE],cy=d?d.cy:1;document.getElementById("ht").textContent=d?d.full:"Selecciones";document.getElementById("b5").textContent="🎯 Partido a partido: "+(ONE?"SÍ":"NO");
+var h="<div class='sw'><span class='grp'>Cadena</span>"+[1,2].map(function(c){var lk=c==2&&!selDone(21);return"<button class='"+(cy==c?"on":"")+(lk?" lk":"")+"' onclick='selCy("+c+")'>"+(lk?"🔒 ":"🏆 ")+CHN[c]+(c==2&&selDone(47)||c==1&&selDone(21)?" ✓":"")+"</button>"}).join("")+"</div>";
+CH[cy].forEach(function(st,si){var lk=stepLocked(cy,si);h+="<div class='sw'><span class='grp'>"+st.t+"</span>"+st.ids.map(function(k){var dn=selDone(k),il=!SELD[k].info&&!selReady(k);return"<button class='"+(MODE==k?"on":"")+(il?" lk":"")+"' onclick='setM("+k+")'>"+(il?"🔒 ":"")+SELD[k].nm+(dn?" ✓":"")+"</button>"}).join("")+"</div>"});
 var e=document.getElementById("sw");e.innerHTML=h;e.classList.add("rows")}
-function drawDep(m){selSw();var E2=document.getElementById.bind(document),miss=selMissing(m);E2("hs").textContent="Todavía no se puede jugar: faltan competencias previas";E2("stp").innerHTML="";E2("tabs").innerHTML="";
-E2("ban").innerHTML="";E2("v").innerHTML="<div class='c'><h2>⏳ Para armar "+SELD[m].nm+" primero tienen que terminar</h2><p class='lg' style='margin:0;line-height:1.9'>"+miss.map(function(x){var K=GC[x];return"• "+SELD[x].full+(K?" (en juego)":" (sin empezar)")+" <button class='fb' style='flex:none;padding:5px 10px;margin-left:6px' onclick='setM("+x+")'>Ir</button>"}).join("<br>")+"</p></div>";
-E2("b1").textContent="⏩ Simular lo que falta y armar "+SELD[m].nm;E2("help").textContent="Simula en un toque todas las competencias previas que falten (las que ya jugaste se respetan).";E2("b2").textContent="⏩ Simular todo";E2("b2").disabled=true}
-function drawSel(m){var K=selGet(m);if(K)drawG(K);else drawDep(m)}
+// cambiar de cadena: va a la primera competencia que falta terminar
+function selCy(c){var all=[];CH[c].forEach(function(st){all=all.concat(st.ids)});var m=all.filter(function(x){return!SELD[x].info&&!selDone(x)})[0];setM(m!=null?m:all[all.length-1])}
+function nextOf(m){var d=SELD[m],all=[];CH[d.cy].forEach(function(st){all=all.concat(st.ids)});var i=all.indexOf(m);return all[i+1]!=null?all[i+1]:d.cy==1?CH[2][0].ids[0]:null}
+function drawDep(m){selSw();var E2=document.getElementById.bind(document),miss=selMissing(m),d=SELD[m];E2("hs").textContent="🔒 Todavía no se puede jugar: es el paso "+(d.st+1)+" de la cadena";E2("stp").innerHTML="";E2("tabs").innerHTML="";
+var stepMiss=miss.filter(function(x){return SELD[x].cy==d.cy&&SELD[x].st==d.st-1}),earlier=miss.length-stepMiss.length;
+E2("ban").innerHTML="";E2("v").innerHTML="<div class='c'><h2>⏳ Para jugar "+d.nm+" primero tiene que terminar "+(d.st?"el paso "+d.st+" ("+CH[d.cy][d.st-1].t.replace(/^\d · /,"").toLowerCase()+")":"el Mundial 2030")+"</h2><p class='lg' style='margin:0;line-height:1.9'>"+(stepMiss.length?stepMiss:miss).map(function(x){var K=GC[x];return"• "+SELD[x].full+(K?" (en juego)":" (sin empezar)")+(selReady(x)?" <button class='fb' style='flex:none;padding:5px 10px;margin-left:6px' onclick='setM("+x+")'>Ir</button>":"")}).join("<br>")+(stepMiss.length&&earlier?"<br>… y "+earlier+" competencias de pasos anteriores.":"")+"</p></div>";
+E2("b1").textContent="⏩ Simular lo que falta y armar "+d.nm;E2("help").textContent="Simula en un toque todas las competencias anteriores de la cadena que falten (las que ya jugaste se respetan).";E2("b2").textContent="⏩ Simular todo";E2("b2").disabled=true}
+function drawInfo(m){selSw();var E2=document.getElementById.bind(document),d=SELD[m],nx=nextOf(m);E2("hs").textContent=d.full;E2("stp").innerHTML="";E2("tabs").innerHTML="";E2("ban").innerHTML="";E2("v").innerHTML=d.info();
+E2("b1").textContent=nx!=null?"⏭ Ir a "+SELD[nx].full:"✓ Listo";E2("help").textContent="";E2("b2").textContent="⏩ Simular todo";E2("b2").disabled=true}
+function drawSel(m){if(SELD[m].info)return selReady(m)?drawInfo(m):drawDep(m);var K=selGet(m);if(K)drawG(K);else drawDep(m)}
 function selEnter(){if(SMODE)return;SMODE=1;CMODE=MODE;MODE=SCUR;setM(MODE)}
 function selLeave(){if(!SMODE)return;SMODE=0;SCUR=MODE;MODE=CMODE;tab=0}
 
@@ -833,7 +1026,8 @@ function mcG(K,m,ri,mi){var pl=m.w!=null;function row(t,g){return"<div class='r"
 function ztG(K,tb){var o=ord(K,tb.ids),h="<tr><th>#</th><th class='n'>Equipo</th><th>PJ</th><th class='hm'>G</th><th class='hm'>E</th><th class='hm'>P</th><th class='hm'>DG</th><th>Pts</th></tr>";
 o.forEach(function(i,k){var s=K.S[i];h+="<tr class='"+(tb.cl(k,o.length,i)||"")+"'><td>"+(k+1)+"</td><td class='n'>"+bg(gn(K,i))+"</td><td>"+s.pj+"</td><td class='hm'>"+s.g+"</td><td class='hm'>"+s.e+"</td><td class='hm'>"+s.p+"</td><td class='hm'>"+(s.gf-s.gc)+"</td><td class='p'>"+s.pt+"</td></tr>"});
 return"<div class='c'><h2>"+tb.t+"</h2><div class='sc'><table>"+h+"</table></div></div>"}
-function viewG(K){var h="",R=K.rounds[K.ri],i,tg=K.tg&&tab>=10?K.tg[tab-10]:null,tabsV=tg?tg.f.map(function(x){return K.tabs[x]}):K.tabs,inT={},flt=null;
+function viewG(K){return(K.note||"")+viewG0(K)}
+function viewG0(K){var h="",R=K.rounds[K.ri],i,tg=K.tg&&tab>=10?K.tg[tab-10]:null,tabsV=tg?tg.f.map(function(x){return K.tabs[x]}):K.tabs,inT={},flt=null;
 if(tg){tabsV.forEach(function(t){t.ids.forEach(function(x){inT[x]=1})});flt=function(m){return inT[m.h]||inT[m.a]}}
 if((tab==0||tg)&&K.tabs.length){h="<div class='g'>"+tabsV.map(function(t){return ztG(K,t)}).join("")+"</div><p class='lg' style='margin:6px 2px 12px'>"+(tg?tg.leg:K.leg)+"</p>";
 if(!K.done&&!R.ko)h+=cardG(K,R,flt);
@@ -849,9 +1043,9 @@ E2("ban").innerHTML=(K.done?"<div class='trs'>"+K.ban()+"</div>":"")+(K.sel?"":m
 E2("tabs").innerHTML=(K.tg?K.tg.map(function(g,i){return[10+i,"📊 "+g.t]}).concat([[1,"⚔️ Llaves"]]):K.tabs.length?[[0,"📊 Tablas"],[1,"⚔️ Llaves"]]:[[1,"⚔️ Llaves"]]).map(function(x){return"<button class='"+(tab==x[0]?"on":"")+"' onclick='tab="+x[0]+";drawG(GC["+GC.indexOf(K)+"])'>"+x[1]+"</button>"}).join("");
 E2("v").innerHTML=viewG(K);
 var b1=E2("b1"),hp=E2("help");
-if(K.done){b1.textContent=K.sel?"🔄 Volver a jugar esta competencia":"🔄 Repetir esta temporada";hp.textContent=K.sel?"Terminó. Arriba están los campeones y clasificados.":"Terminó. Mirá abajo ascensos y descensos."}
+if(K.done){b1.textContent=K.sel?"🔄 Volver a jugar esta competencia":"🔄 Repetir esta temporada";hp.textContent=K.sel?"Terminó. Arriba están los campeones y clasificados. Si la volvés a jugar, se borran las competencias que vienen después en la cadena.":"Terminó. Mirá abajo ascensos y descensos."}
 else{b1.textContent=ONE?"▶ Jugar próximo partido":"▶ Jugar: "+R.nm.toLowerCase();var pn=R.ms.filter(function(m){return m.w==null})[0];hp.textContent=(R.leg?"Llave de ida y vuelta: pasa el que hace más goles en el global. ":R.ko?"Partido único: el que pierde queda eliminado. ":"")+(ONE&&pn?"Próximo: "+gn(K,pn.h)+" vs "+gn(K,pn.a)+". También podés tocar ▶ en cualquier partido.":"")}
-E2("b2").textContent="⏩ Simular toda la competencia";E2("b2").disabled=!!K.done}
+var nx=K.sel&&K.done&&MODE>=10?nextOf(MODE):null;if(nx!=null){E2("b2").textContent="⏭ Siguiente: "+SELD[nx].nm;E2("b2").disabled=false}else{E2("b2").textContent="⏩ Simular toda la competencia";E2("b2").disabled=!!K.done}}
 function mover(){var okL=champ[1]!=null,okP=PS=="end",okB=BM&&BM.done,okF=FA&&FA.done,okC=CC&&CC.done;if(!okL&&!okP&&!okB&&!okF&&!okC)return"";
 var o=okL?annual():null,RL=okL?rel():null,ok=okL&&okP&&okB&&okF&&okC,w="<i>falta terminar</i>",nn=function(K,a){return a.map(function(i){return"<b>"+gn(K,i)+"</b>"}).join(", ")},PTK={T:PT};
 var pdn=okP?zoneP(0).slice(16).concat(zoneP(1).slice(16)):[];
@@ -878,10 +1072,10 @@ YR++;reset();resetP();BM=mkB();FA=mkF();CC=mkP();CP=mkC();setGC();redraw()}
 function redraw(){MODE>=10?drawSel(MODE):MODE==0?draw():MODE==1?drawP():drawG(GC[MODE])}
 function sw(){if(SMODE)return selSw();document.getElementById("sw").classList.remove("rows");document.getElementById("ht").textContent="Fútbol argentino "+YR;document.getElementById("b5").textContent="🎯 Partido a partido: "+(ONE?"SÍ":"NO");
 document.getElementById("sw").innerHTML=["🏆 Liga","🥈 Primera Nacional","🥉 B Metro","🌎 Federal A","🏅 Copa Argentina","🔰 Primera C"].map(function(x,i){return"<button class='"+(MODE==i?"on":"")+"' onclick='setM("+i+")'>"+x+"</button>"}).join("")}
-function setM(m){if(m>=10){MODE=m;var K=selGet(m);tab=K&&K.tg?10:K&&!K.tabs.length?1:0;K?drawG(K):drawDep(m);return}MODE=m;tab=m==4?1:0;if(m==1){RP?drawP():resetP()}else if(m>=2)drawG(GC[m]);else draw()}
+function setM(m){if(m>=10){MODE=m;if(SELD[m].info){tab=0;drawSel(m);return}var K=selGet(m);tab=K&&K.tg?10:K&&!K.tabs.length?1:0;K?drawG(K):drawDep(m);return}MODE=m;tab=m==4?1:0;if(m==1){RP?drawP():resetP()}else if(m>=2)drawG(GC[m]);else draw()}
 function rstG(m){if(m>=10)return selReset(m);if(m==2)BM=mkB();else if(m==3)FA=mkF();else if(m==4)CP=mkC();else CC=mkP();setGC();tab=m==4?1:0;drawG(GC[m])}
-document.getElementById("b1").onclick=function(){if(MODE>=10&&!GC[MODE]){SELD[MODE].deps.forEach(selEnsure);setM(MODE);return}if(MODE>=2){var K=GC[MODE];if(K.done)rstG(MODE);else{gstep(K,ONE);drawG(K)}return}if(MODE==1){if(PS=="end")resetP();else{stepP();drawP()}return}if(stage=="end"){if(tour==0)startTour(1);else{reset();return}}else step();draw()};
-document.getElementById("b2").onclick=function(){if(MODE>=10&&!GC[MODE])return;if(MODE>=2){var K=GC[MODE];while(!K.done)gstep(K,0);drawG(K);return}if(MODE==1){while(PS!="end")stepP();drawP();return}var t=tour;while(stage!="end"&&tour==t)step();draw()};
+document.getElementById("b1").onclick=function(){if(MODE>=10&&SELD[MODE].info&&selReady(MODE)){var nx=nextOf(MODE);if(nx!=null)setM(nx);return}if(MODE>=10&&!GC[MODE]){SELD[MODE].deps.forEach(selEnsure);setM(MODE);return}if(MODE>=2){var K=GC[MODE];if(K.done)rstG(MODE);else{gstep(K,ONE);drawG(K)}return}if(MODE==1){if(PS=="end")resetP();else{stepP();drawP()}return}if(stage=="end"){if(tour==0)startTour(1);else{reset();return}}else step();draw()};
+document.getElementById("b2").onclick=function(){if(MODE>=10&&!GC[MODE])return;if(MODE>=10&&GC[MODE].done){var nx=nextOf(MODE);if(nx!=null)setM(nx);return}if(MODE>=2){var K=GC[MODE];while(!K.done)gstep(K,0);drawG(K);return}if(MODE==1){while(PS!="end")stepP();drawP();return}var t=tour;while(stage!="end"&&tour==t)step();draw()};
 document.getElementById("b4").onclick=function(){MODE>=2?rstG(MODE):MODE==1?resetP():reset()};
 document.getElementById("b5").onclick=function(){ONE=!ONE;redraw()};
 reset();BM=mkB();FA=mkF();CC=mkP();CP=mkC();setGC();sw();
