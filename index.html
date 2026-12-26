@@ -335,15 +335,19 @@ function cap(D){return CAP*Math.tanh(D/CAP)}
 function lam(D,bh,ba){D=cap(D);return[bh*Math.exp(KK*D),ba*Math.exp(-KK*D)]}
 // corrección Dixon-Coles: los goles de cada equipo no son del todo independientes; sube un poco los 0-0 y 1-1
 function tau(x,y,l,m){return x==0&&y==0?1-l*m*RHO:x==0&&y==1?1+l*RHO:x==1&&y==0?1+m*RHO:x==1&&y==1?1-RHO:1}
-function score(l,m){var M=Math.max(1-l*m*RHO,1-RHO);for(var t=0;t<60;t++){var x=pois(l),y=pois(m);if(Math.random()*M<=tau(x,y,l,m))return[x,y]}return[pois(l),pois(m)]}
+function score(l,m,RHO){var M=Math.max(1-l*m*RHO,1-RHO);for(var t=0;t<60;t++){var x=pois(l),y=pois(m);if(Math.random()*M<=tau(x,y,l,m))return[x,y]}return[pois(l),pois(m)]}
 // lo que "se espera" que saque el local (1 = gana seguro, 0,5 = parejo)
 function share(D,bh,ba){var q=lam(D,bh,ba);return 1/(1+Math.exp(-1.1*Math.log(q[0]/q[1])))}
 // fh/fa: racha de cada equipo (-1 a 1). El que viene bien juega un poquito mejor.
-function match(D,bh,ba,fh,fa){var q=lam(D+FW*((fh||0)-(fa||0)),bh,ba);return score(q[0],q[1])}
+function match(D,bh,ba,fh,fa){var q=lam(D+FW*((fh||0)-(fa||0)),bh,ba);return score(q[0],q[1],RHO)}
+// Selecciones: fórmula ajustada con más de 10.000 partidos oficiales reales (2010-2026). D = 1 son 400 puntos del ranking FIFA.
+// No se suaviza como en los clubes: entre selecciones muy desparejas el favorito gana casi siempre.
+function lamN(D,bh,ba){D=Math.max(-5,Math.min(5,D));var q=.085*D*D;var g=function(x){return x>3?3+(x-3)*.6:x};return[g(bh*Math.exp(.86*D-q)),g(ba*Math.exp(-.86*D-q))]}
+function matchN(D,bh,ba,fh,fa){var q=lamN(D+FW*((fh||0)-(fa||0)),bh,ba);return score(q[0],q[1],-.05)}
 // actualiza las rachas después de un partido: sube si le fue mejor de lo esperado, baja si peor
-function form(fh,fa,x,y,D,bh,ba){var e=share(D,bh,ba),r=x>y?1:x==y?.5:0,c=function(v){return Math.max(-1,Math.min(1,v))};return[c(.85*(fh||0)+.6*(r-e)),c(.85*(fa||0)-.6*(r-e))]}
+function form(fh,fa,x,y,D,bh,ba,nat){var z=nat?lamN(D,bh,ba):0,e=nat?1/(1+Math.pow(z[1]/z[0],1.1)):share(D,bh,ba),r=x>y?1:x==y?.5:0,c=function(v){return Math.max(-1,Math.min(1,v))};return[c(.85*(fh||0)+.6*(r-e)),c(.85*(fa||0)-.6*(r-e))]}
 function gauss(){return Math.sqrt(-2*Math.log(1-Math.random()))*Math.cos(2*Math.PI*Math.random())}
-return{pois:pois,match:match,form:form,lam:lam,share:share,gauss:gauss}})();
+return{pois:pois,match:match,matchN:matchN,form:form,lam:lam,share:share,gauss:gauss}})();
 
 /* ===== Carga de resultados a mano + botón Sim por partido (lo usan todas las competencias) ===== */
 var DR={},ED={},EDK={};
@@ -394,7 +398,7 @@ function shufA(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.random()*
 
 // ---------- motor: competencia de selecciones ----------
 // escala: ~300 puntos FIFA de diferencia ≈ D 1 (un equipo claramente superior). Localía completa en eliminatorias; en los torneos el anfitrión tiene media localía
-function mkSK(id,nm,teams,phs){var K=mkK(id,nm,teams.map(function(t){return{n:t.n,s:t.s,c:t.c,iso:t.iso}}),40,1.45,.97,phs);K.sel=1;K.h2h=H2H.test(id);K.fn=1.12;K.hb=[1.22,1.03];K.E=K.T.map(function(x){return x.s+(Math.random()+Math.random()+Math.random()-1.5)*8});K.hosts={};K.q=[];newS(K);K.tabs=[];return K}
+function mkSK(id,nm,teams,phs){var K=mkK(id,nm,teams.map(function(t){return{n:t.n,s:t.s,c:t.c,iso:t.iso}}),40,1.42,.98,phs);K.sel=1;K.h2h=H2H.test(id);K.fn=1.22;K.hb=[1.32,1.1];K.E=K.T.map(function(x){return x.s+(Math.random()+Math.random()+Math.random()-1.5)*8});K.hosts={};K.q=[];newS(K);K.tabs=[];return K}
 function sidx(K,name){for(var i=0;i<K.T.length;i++)if(K.T[i].n==name||NTt(name)&&K.T[i].n==NTt(name).n)return i;return -1}
 // fases: cada función arma las rondas siguientes cuando termina la anterior
 function staged(K,st){var si=0;K.q=[];K.gen=function(){while(!K.q.length){if(si>=st.length)return null;var r=st[si++]();if(r&&r.length)K.q=K.q.concat(r)}return K.q.shift()};K.rounds=[K.gen()];K.ri=0;return K}
@@ -1004,11 +1008,12 @@ function mkK(id,nm,T,sc,fh,fa,phs){var K={id:id,nm:nm,T:T,sc:sc,fh:fh,fa:fa,phs:
 function newS(K){K.rs=K.rounds.length;K.S=K.T.map(function(){return{pj:0,g:0,e:0,p:0,gf:0,gc:0,pt:0}})}
 function recS(K,h,a,x,y){var H=K.S[h],A=K.S[a],ph=x>y?3:x==y?1:0,pa=y>x?3:x==y?1:0;H.pj++;A.pj++;H.gf+=x;H.gc+=y;A.gf+=y;A.gc+=x;H.pt+=ph;A.pt+=pa;if(x>y){H.g++;A.p++}else if(x<y){A.g++;H.p++}else{H.e++;A.e++}K.tp[h]+=ph;K.tp[a]+=pa;K.tn[h]++;K.tn[a]++}
 function ord(K,ids){return ids.slice().sort(function(x,y){var a=K.S[x],b=K.S[y];return b.pt-a.pt||(K.rk?K.rk[x]-K.rk[y]:0)||(b.gf-b.gc)-(a.gf-a.gc)||b.gf-a.gf||K.tb[x]-K.tb[y]})}
-function gD(K,m){return(K.E[m.h]-K.E[m.a])/(K.sc*.9)}
+// Bolivia de local juega en la altura: en eliminatorias gana casi la mitad de los partidos en casa y casi ninguno afuera
+function gD(K,m,neu){return(K.E[m.h]-K.E[m.a])/(K.sel?40:K.sc*.9)+(K.sel&&!neu&&K.T[m.h].n=="Bolivia"?.7:0)}
 // goles base: local/visitante, cancha neutral, o anfitrión en su torneo (media localía)
 function basG(K,m,neu){if(!neu)return[K.fh,K.fa];if(K.hosts&&K.hosts[m.h])return K.hb||[K.fh,K.fa];var b=K.fn||1;return[b,b]}
-function scoreG(K,m,neu){var q=basG(K,m,neu);return CORE.match(gD(K,m),q[0],q[1],K.fm[m.h],K.fm[m.a])}
-function setG(K,m,ko,neu,x,y){var q=basG(K,m,neu),f=CORE.form(K.fm[m.h],K.fm[m.a],x,y,gD(K,m),q[0],q[1]);K.fm[m.h]=f[0];K.fm[m.a]=f[1];m.gh=x;m.ga=y;
+function scoreG(K,m,neu){var q=basG(K,m,neu);return CORE[K.sel?"matchN":"match"](gD(K,m,neu),q[0],q[1],K.fm[m.h],K.fm[m.a])}
+function setG(K,m,ko,neu,x,y){var q=basG(K,m,neu),f=CORE.form(K.fm[m.h],K.fm[m.a],x,y,gD(K,m,neu),q[0],q[1],K.sel);K.fm[m.h]=f[0];K.fm[m.a]=f[1];m.gh=x;m.ga=y;
 if(m.leg==1){m.w=-1;return}
 if(ko&&m.p){var ah=x+m.p.ga,aa=y+m.p.gh;m.agg=[ah,aa];if(ah==aa){m.pen=1;m.w=Math.random()<.5+(K.E[m.h]-K.E[m.a])/300?m.h:m.a}else m.w=ah>aa?m.h:m.a;m.l=m.w==m.h?m.a:m.h}
 else if(ko){if(x==y){m.pen=1;m.w=Math.random()<.5+(K.E[m.h]-K.E[m.a])/300?m.h:m.a}else m.w=x>y?m.h:m.a;m.l=m.w==m.h?m.a:m.h}else{m.w=-1;recS(K,m.h,m.a,x,y)}}
